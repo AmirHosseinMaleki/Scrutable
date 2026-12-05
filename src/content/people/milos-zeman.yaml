@@ -1,3 +1,13 @@
 name: "Miloš Zeman"
 sort_name: "Zeman Miloš"
 sample: false
+photo:
+  file: milos-zeman.jpg
+  author: "Haim Zach"
+  license: CC-BY-SA-3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  taken_year: 2022
+  source_url: https://commons.wikimedia.org/wiki/File:Milo%C5%A1_Zeman_2022.jpg
+  source_date: "2026-12-05"
+  last_checked: "2026-12-05"
+  source_date_is_retrieval: true
