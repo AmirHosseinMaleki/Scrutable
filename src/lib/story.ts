@@ -26,7 +26,7 @@ export function pastElections<E extends Election>(elections: E[]): DatedElection
 /** Plural headings and the label for the result of each election type. Order is the order groups are shown in. */
 export const KINDS: { kind: ElectionKind; plural: string; winnerLabel: string; rowLabel: string }[] = [
   { kind: 'presidential', plural: 'presidential elections', winnerLabel: 'Winner', rowLabel: 'Candidate' },
-  { kind: 'parliamentary', plural: 'parliamentary elections', winnerLabel: 'Largest party', rowLabel: 'Party or list' },
+  { kind: 'parliamentary', plural: 'parliamentary elections', winnerLabel: 'Most votes', rowLabel: 'Party or list' },
   { kind: 'senate', plural: 'senate elections', winnerLabel: 'Majority', rowLabel: 'Party' },
 ];
 export const kindInfo = (kind: ElectionKind) => KINDS.find((k) => k.kind === kind)!;
