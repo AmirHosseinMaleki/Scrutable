@@ -18,7 +18,7 @@ rounds:
       - name: "SPOLU (ODS, KDU-ČSL, TOP 09)"
         share: 23.36
         seats: 52
-      - name: "STAROSTOVÉ A NEZÁVISLÉ"
+      - name: "STAROSTOVÉ A NEZÁVISLÍ"
         share: 11.23
         seats: 22
       - name: "Česká pirátská strana"
