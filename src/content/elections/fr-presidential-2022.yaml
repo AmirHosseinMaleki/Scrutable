@@ -42,7 +42,7 @@ rounds:
         share: 0.56
     source_url: https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm
     source_date: "2022-04-13"
-    last_checked: "2026-11-07"
+    last_checked: "2026-12-05"
   - round: 2
     date: "2022-04-24"
     turnout: 71.99
@@ -54,7 +54,7 @@ rounds:
         share: 41.45
     source_url: https://www.conseil-constitutionnel.fr/decision/2022/2022197PDR.htm
     source_date: "2022-04-27"
-    last_checked: "2026-11-07"
+    last_checked: "2026-12-05"
 winner:
   name: "Emmanuel Macron"
   person: emmanuel-macron

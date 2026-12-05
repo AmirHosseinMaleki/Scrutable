@@ -47,7 +47,7 @@ rounds:
         share: 0.47
     source_url: https://www.conseil-constitutionnel.fr/election-presidentielle-2002/resultats-du-1er-tour
     source_date: "2002-04-24"
-    last_checked: "2026-11-07"
+    last_checked: "2026-12-05"
   - round: 2
     date: "2002-05-05"
     turnout: 79.71
@@ -59,7 +59,7 @@ rounds:
         share: 17.79
     source_url: https://www.conseil-constitutionnel.fr/decision/2002/2002111PDR.htm
     source_date: "2002-05-08"
-    last_checked: "2026-11-07"
+    last_checked: "2026-12-05"
 winner:
   name: "Jacques Chirac"
   person: jacques-chirac
