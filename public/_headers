@@ -1,0 +1,7 @@
+# Response headers set by Cloudflare Pages. The local preview server ignores this file.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: frame-ancestors 'none'; base-uri 'self'; form-action 'none'; object-src 'none'
