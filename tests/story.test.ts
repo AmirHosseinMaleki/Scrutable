@@ -84,7 +84,7 @@ describe('groupByKind', () => {
     expect(groupByKind(elections).map((g) => g.kind)).toEqual(['presidential']);
   });
   it('has a label for every kind', () => {
-    expect(kindInfo('parliamentary').winnerLabel).toBe('Largest party');
+    expect(kindInfo('parliamentary').winnerLabel).toBe('Most votes');
     expect(kindInfo('presidential').winnerLabel).toBe('Winner');
   });
 });
