@@ -1,0 +1,66 @@
+# Real result from the Czech Statistical Office's volby.gov.cz open data file (generated 5 October 2025, after the votes were converted into seats). Shares are % of valid votes; turnout is the share of voters in the electoral roll.
+# Every party with seats or at least 1% of valid votes is listed. The election was held on 3 and 4 October 2025; the round date is the first voting day.
+country: "cz"
+kind: "parliamentary"
+name: "Czech Chamber of Deputies election 2025"
+status: "past"
+sample: false
+date: "2025-10-03"
+rounds:
+  - round: 1
+    date: "2025-10-03"
+    turnout: 68.95
+    seats_total: 200
+    results:
+      - name: "ANO 2011"
+        share: 34.51
+        seats: 80
+      - name: "SPOLU (ODS, KDU-ČSL, TOP 09)"
+        share: 23.36
+        seats: 52
+      - name: "STAROSTOVÉ A NEZÁVISLÍ"
+        share: 11.23
+        seats: 22
+      - name: "Česká pirátská strana"
+        share: 8.97
+        seats: 18
+      - name: "Svoboda a přímá demokracie (SPD)"
+        share: 7.78
+        seats: 15
+      - name: "Motoristé sobě"
+        share: 6.77
+        seats: 13
+      - name: "Stačilo!"
+        share: 4.3
+        seats: 0
+      - name: "PŘÍSAHA občanské hnutí"
+        share: 1.07
+        seats: 0
+    source_url: "https://volby.gov.cz/appdata/ps2025/odata/vysledky.xml"
+    source_date: "2025-10-05"
+    last_checked: "2026-11-22"
+winner:
+  name: "ANO 2011"
+term_ongoing: true
+term_facts:
+  - status: "found"
+    label: "Government formed after the election"
+    items:
+      - "Prime minister: Andrej Babiš"
+      - "Government in office from 15 December 2025"
+    source_url: "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005011.htm"
+    source_date: "2026-01-13"
+    last_checked: "2026-11-22"
+    also_sources:
+      - source_url: "https://vlada.gov.cz/en/vlada/"
+        source_date: "2026-11-22"
+        last_checked: "2026-11-22"
+        source_date_is_retrieval: true
+  - status: "found"
+    label: "Confidence vote in the Chamber of Deputies"
+    items:
+      - "15 January 2026: 108 of the 199 deputies present voted in favour"
+    source_url: "https://www.psp.cz/zprava/21547"
+    source_date: "2026-01-15"
+    last_checked: "2026-11-22"
+    also_sources: []

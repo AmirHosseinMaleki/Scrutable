@@ -1,0 +1,69 @@
+# Real result from the Czech Statistical Office's volby.gov.cz open data (generated on the day it was read). Shares are % of valid votes; turnout is the share of voters in the electoral roll.
+# Every party with seats or at least 1% of valid votes is listed. The winner is the party or alliance with the most votes (SPOLU); ANO 2011 won one more seat (72 against 71).
+# The election was held on 8 and 9 October 2021; the round date is the first voting day.
+country: "cz"
+kind: "parliamentary"
+name: "Czech Chamber of Deputies election 2021"
+status: "past"
+sample: false
+date: "2021-10-08"
+rounds:
+  - round: 1
+    date: "2021-10-08"
+    turnout: 65.43
+    seats_total: 200
+    results:
+      - name: "SPOLU – ODS, KDU-ČSL, TOP 09"
+        share: 27.79
+        seats: 71
+      - name: "ANO 2011"
+        share: 27.12
+        seats: 72
+      - name: "PIRÁTI a STAROSTOVÉ"
+        share: 15.62
+        seats: 37
+      - name: "Svoboda a přímá demokracie (SPD)"
+        share: 9.56
+        seats: 20
+      - name: "PŘÍSAHA - občanské hnutí Roberta Šlachty"
+        share: 4.68
+        seats: 0
+      - name: "Česká strana sociálně demokratická"
+        share: 4.65
+        seats: 0
+      - name: "Komunistická strana Čech a Moravy"
+        share: 3.6
+        seats: 0
+      - name: "Trikolora Svobodní Soukromníci"
+        share: 2.76
+        seats: 0
+      - name: "VOLNÝ blok"
+        share: 1.33
+        seats: 0
+    source_url: "https://volby.gov.cz/pls/ps2021/vysledky"
+    source_date: "2026-11-22"
+    last_checked: "2026-11-22"
+    source_date_is_retrieval: true
+winner:
+  name: "SPOLU – ODS, KDU-ČSL, TOP 09"
+term_facts:
+  - status: "found"
+    label: "Government formed after the election"
+    items:
+      - "Prime minister: Petr Fiala"
+      - "Government in office from 17 December 2021"
+    source_url: "https://vlada.gov.cz/scripts/detail.php?pgid=1567"
+    source_date: "2025-12-15"
+    last_checked: "2026-11-22"
+    also_sources:
+      - source_url: "https://vlada.gov.cz/en/media-centrum/aktualne/prime-minister-petr-fiala-inaugurated-the-ministers-of-the-new-government-193381/"
+        source_date: "2021-12-18"
+        last_checked: "2026-11-22"
+  - status: "found"
+    label: "Confidence vote in the Chamber of Deputies"
+    items:
+      - "13 January 2022: 106 of the 193 deputies present voted in favour"
+    source_url: "https://www.psp.cz/sqw/cms.sqw?z=15349"
+    source_date: "2022-01-13"
+    last_checked: "2026-11-22"
+    also_sources: []
