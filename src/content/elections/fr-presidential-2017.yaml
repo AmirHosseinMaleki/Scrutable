@@ -41,7 +41,7 @@ rounds:
         share: 0.18
     source_url: https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm
     source_date: "2017-04-26"
-    last_checked: "2026-11-07"
+    last_checked: "2026-12-05"
   - round: 2
     date: "2017-05-07"
     turnout: 74.56
@@ -53,7 +53,7 @@ rounds:
         share: 33.9
     source_url: https://www.conseil-constitutionnel.fr/decision/2017/2017171PDR.htm
     source_date: "2017-05-10"
-    last_checked: "2026-11-07"
+    last_checked: "2026-12-05"
 winner:
   name: "Emmanuel Macron"
   person: emmanuel-macron

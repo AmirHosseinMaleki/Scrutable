@@ -10,17 +10,17 @@ key_dates:
     date: "2027-03-12"
     source_url: https://www.service-public.gouv.fr/particuliers/actualites/A18967
     source_date: "2026-06-18"
-    last_checked: "2026-11-07"
+    last_checked: "2026-12-05"
   - label: "First round"
     date: "2027-04-18"
     source_url: https://www.service-public.gouv.fr/particuliers/actualites/A15053
     source_date: "2026-07-02"
-    last_checked: "2026-11-07"
+    last_checked: "2026-12-05"
   - label: "Second round"
     date: "2027-05-02"
     source_url: https://www.service-public.gouv.fr/particuliers/actualites/A15053
     source_date: "2026-07-02"
-    last_checked: "2026-11-07"
+    last_checked: "2026-12-05"
 also_declared:
   - name: "Karim Bouamrane"
     sort_name: "Bouamrane Karim"
