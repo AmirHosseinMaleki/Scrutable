@@ -1,0 +1,85 @@
+# Real result from the Czech Statistical Office's volby.gov.cz portal (formerly volby.cz). Shares and turnout are as published (turnout = share of voters in the electoral roll).
+# Each round's date is the first of its two voting days (Friday and Saturday), as listed on the Czech Statistical Office's election calendar page (also_sources).
+# Every result line is stored; the site shows round 1 candidates with at least 10% of valid votes.
+country: "cz"
+kind: "presidential"
+name: "Czech presidential election 2023"
+status: "past"
+sample: false
+date: "2023-01-13"
+rounds:
+  - round: 1
+    date: "2023-01-13"
+    turnout: 68.24
+    candidates: 8
+    results:
+      - name: "Petr Pavel"
+        person: "petr-pavel"
+        share: 35.4
+      - name: "Andrej Babiš"
+        share: 34.99
+      - name: "Danuše Nerudová"
+        share: 13.92
+      - name: "Pavel Fischer"
+        share: 6.75
+      - name: "Jaroslav Bašta"
+        share: 4.45
+      - name: "Marek Hilšer"
+        share: 2.56
+      - name: "Karel Diviš"
+        share: 1.35
+      - name: "Tomáš Zima"
+        share: 0.55
+    source_url: "https://volby.gov.cz/pls/prez2023/pe2?xjazyk=EN"
+    source_date: "2026-11-22"
+    last_checked: "2026-11-22"
+    source_date_is_retrieval: true
+    also_sources:
+      - label: "Voting days of both rounds (Czech Statistical Office election calendar)"
+        source_url: "https://csu.gov.cz/volby-2023"
+        source_date: "2023-01-19"
+        last_checked: "2026-11-22"
+  - round: 2
+    date: "2023-01-27"
+    turnout: 70.25
+    results:
+      - name: "Petr Pavel"
+        person: "petr-pavel"
+        share: 58.32
+      - name: "Andrej Babiš"
+        share: 41.67
+    source_url: "https://volby.gov.cz/pls/prez2023/pe2?xjazyk=EN"
+    source_date: "2026-11-22"
+    last_checked: "2026-11-22"
+    source_date_is_retrieval: true
+    also_sources:
+      - label: "Voting days of both rounds (Czech Statistical Office election calendar)"
+        source_url: "https://csu.gov.cz/volby-2023"
+        source_date: "2023-01-19"
+        last_checked: "2026-11-22"
+term_ongoing: true
+winner:
+  name: "Petr Pavel"
+  person: "petr-pavel"
+term_facts:
+  - status: "found"
+    label: "Prime ministers during the term"
+    items:
+      - "Petr Fiala (17 December 2021 – 15 December 2025)"
+      - "Andrej Babiš (government in office from 15 December 2025)"
+    source_url: "https://vlada.gov.cz/scripts/detail.php?pgid=1567"
+    source_date: "2025-12-15"
+    last_checked: "2026-11-22"
+    also_sources:
+      - source_url: "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005011.htm"
+        source_date: "2026-01-13"
+        last_checked: "2026-11-22"
+  - status: "found"
+    label: "Elections to the Chamber of Deputies during the term"
+    items:
+      - "3–4 October 2025"
+    source_url: "https://csu.gov.cz/volby-2025"
+    source_date: "2026-11-22"
+    last_checked: "2026-11-22"
+    source_date_is_retrieval: true
+    also_sources: []

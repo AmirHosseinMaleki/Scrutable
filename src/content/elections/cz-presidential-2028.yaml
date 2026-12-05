@@ -1,0 +1,12 @@
+# The date of the vote is not announced yet. Constitution art. 56: the election is held in the last 60 days of the term and no later than 30 days before it ends; the Chairman of the Senate announces it at least 90 days before the vote.
+country: "cz"
+kind: "presidential"
+name: "Czech presidential election 2028"
+status: "upcoming"
+sample: false
+key_dates:
+  - label: "The current president's term ends (five years after the oath of 9 March 2023)"
+    date: "2028-03-09"
+    source_url: "https://www.psp.cz/eknih/2021ps/psse/stenprot/001schuz/s001001.htm"
+    source_date: "2023-03-09"
+    last_checked: "2026-11-22"

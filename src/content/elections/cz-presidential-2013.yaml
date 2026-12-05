@@ -1,0 +1,102 @@
+# Real result from the Czech Statistical Office's volby.gov.cz portal (formerly volby.cz). Shares and turnout are as published (turnout = share of voters in the electoral roll).
+# Each round's date is the first of its two voting days (Friday and Saturday), as listed on the Czech Statistical Office's election calendar page (also_sources).
+# Every result line is stored; the site shows round 1 candidates with at least 10% of valid votes.
+country: "cz"
+kind: "presidential"
+name: "Czech presidential election 2013"
+status: "past"
+sample: false
+date: "2013-01-11"
+rounds:
+  - round: 1
+    date: "2013-01-11"
+    turnout: 61.31
+    candidates: 9
+    results:
+      - name: "Miloš Zeman"
+        person: "milos-zeman"
+        share: 24.21
+      - name: "Karel Schwarzenberg"
+        share: 23.4
+      - name: "Jan Fischer"
+        share: 16.35
+      - name: "Jiří Dienstbier"
+        share: 16.12
+      - name: "Vladimír Franz"
+        share: 6.84
+      - name: "Zuzana Roithová"
+        share: 4.95
+      - name: "Taťana Fischerová"
+        share: 3.23
+      - name: "Přemysl Sobotka"
+        share: 2.46
+      - name: "Jana Bobošíková"
+        share: 2.39
+    source_url: "https://volby.gov.cz/pls/prez2013/pe2?xjazyk=EN"
+    source_date: "2026-11-22"
+    last_checked: "2026-11-22"
+    source_date_is_retrieval: true
+    also_sources:
+      - label: "Voting days of both rounds (Czech Statistical Office election calendar)"
+        source_url: "https://csu.gov.cz/msk/volby-v-roce-2013"
+        source_date: "2024-09-24"
+        last_checked: "2026-11-22"
+  - round: 2
+    date: "2013-01-25"
+    turnout: 59.11
+    results:
+      - name: "Miloš Zeman"
+        person: "milos-zeman"
+        share: 54.8
+      - name: "Karel Schwarzenberg"
+        share: 45.19
+    source_url: "https://volby.gov.cz/pls/prez2013/pe2?xjazyk=EN"
+    source_date: "2026-11-22"
+    last_checked: "2026-11-22"
+    source_date_is_retrieval: true
+    also_sources:
+      - label: "Voting days of both rounds (Czech Statistical Office election calendar)"
+        source_url: "https://csu.gov.cz/msk/volby-v-roce-2013"
+        source_date: "2024-09-24"
+        last_checked: "2026-11-22"
+winner:
+  name: "Miloš Zeman"
+  person: "milos-zeman"
+term_facts:
+  - status: "found"
+    label: "Prime ministers during the term"
+    items:
+      - "Petr Nečas (13 July 2010 – 10 July 2013)"
+      - "Jiří Rusnok (10 July 2013 – 29 January 2014)"
+      - "Bohuslav Sobotka (29 January 2014 – 13 December 2017)"
+      - "Andrej Babiš, first government (13 December 2017 – 27 June 2018)"
+    source_url: "https://vlada.gov.cz/cz/clenove-vlady/historie-minulych-vlad/prehled-vlad-cr/1993-2010-cr/petr-necas/prehled-byvalych-clenu-vlady-petra-necase-96390/"
+    source_date: "2013-07-10"
+    last_checked: "2026-11-22"
+    also_sources:
+      - source_url: "https://vlada.gov.cz/cz/clenove-vlady/historie-minulych-vlad/prehled-vlad-cr/1993-2013-cr/jiri-rusnok/prehled-clenu-vlady-jiriho-rusnoka-13-07-2013---29-01-2014-115419/"
+        source_date: "2014-01-30"
+        last_checked: "2026-11-22"
+      - source_url: "https://vlada.gov.cz/cz/clenove-vlady/historie-minulych-vlad/prehled-vlad-cr/1993-2013-cr/bohuslav_sobotka/prehled-clenu-vlady-bohuslava-sobotky-29-01-2014---trva-124534/"
+        source_date: "2014-11-18"
+        last_checked: "2026-11-22"
+      - source_url: "https://vlada.gov.cz/cz/clenove-vlady/historie-minulych-vlad/prehled-vlad-cr/1993-2017-cr/andrej-babis-i/prehled-clenu-vlady-andreje-babise-13-12-2017-27-06-2018-166989/"
+        source_date: "2018-06-27"
+        last_checked: "2026-11-22"
+  - status: "found"
+    label: "Elections to the Chamber of Deputies during the term"
+    items:
+      - "25–26 October 2013 (early election, after the Chamber was dissolved on 28 August 2013)"
+      - "20–21 October 2017"
+    source_url: "https://volby.gov.cz/pls/ps2013/ps?xjazyk=EN"
+    source_date: "2026-11-22"
+    last_checked: "2026-11-22"
+    source_date_is_retrieval: true
+    also_sources:
+      - source_url: "https://volby.gov.cz/pls/ps2017nss/ps?xjazyk=EN"
+        source_date: "2026-11-22"
+        last_checked: "2026-11-22"
+        source_date_is_retrieval: true
+      - source_url: "https://www.psp.cz/sqw/cms.sqw?z=5827"
+        source_date: "2013-08-28"
+        last_checked: "2026-11-22"
