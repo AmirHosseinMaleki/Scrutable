@@ -18,6 +18,7 @@ const country = await getCountry(slug!);
 const election = await getUpcomingElection(slug!);
 const dates = [...election.key_dates].sort((a, b) => a.date.localeCompare(b.date));
 const compare = await hasCompare(slug!);
+const electionChecked = oldestChecked(election);
 const pastGroups = groupByKind(pastElections(await getElections(slug!)));
 const pastCount = pastGroups.reduce((n, g) => n + g.elections.length, 0);
 const storyText = pastGroups.length === 1 ? `The last ${numberWord(pastCount)} elections.` : 'Past elections, by type.';
@@ -34,6 +35,13 @@ const links = [
 
   <section class="mt-12" aria-labelledby="dates-heading">
     <h2 id="dates-heading" class="text-2xl font-semibold">Key dates</h2>
+    {
+      !election.date && electionChecked && (
+        <p class="mt-3 text-muted">
+          No date for the vote found as of <time datetime={electionChecked}>{formatDate(electionChecked)}</time>.
+        </p>
+      )
+    }
     <ol class="mt-4 divide-y divide-line rounded-xl border border-line">
       {
         dates.map((d) => (

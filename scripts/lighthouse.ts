@@ -32,7 +32,7 @@ await new Promise<void>((r) => server.listen(0, '127.0.0.1', r));
 const base = `http://127.0.0.1:${(server.address() as { port: number }).port}`;
 
 const pages = readdirSync(dist, { recursive: true, encoding: 'utf8' })
-  .filter((f) => f.endsWith('index.html'))
+  .filter((f) => f.endsWith('index.html') || f === '404.html')
   .map((f) => `/${f.replace(/index\.html$/, '')}`)
   .sort();
 

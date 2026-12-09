@@ -4,9 +4,9 @@ import Card from '../components/Card.astro';
 import { getCountries, getUpcomingElection, siteLastChecked } from '../lib/content';
 
 const steps = [
-  { title: 'How it works', text: 'The rounds, the dates and how to vote.' },
-  { title: 'Who is running', text: 'Every candidate, with one plain line per topic.' },
-  { title: 'The story so far', text: 'The last five elections, and what the winners promised.' },
+  { title: 'How it works', text: 'The rules, the dates and how to vote.' },
+  { title: 'Who is running', text: 'Who has declared, and what the candidates we cover propose.' },
+  { title: 'The story so far', text: 'Past elections: who won and what happened next.' },
 ];
 const countries = await Promise.all(
   (await getCountries()).map(async (c) => ({ ...c, election: await getUpcomingElection(c.slug) })),
