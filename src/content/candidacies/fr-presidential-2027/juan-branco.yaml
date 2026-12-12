@@ -6,11 +6,11 @@ status: declared
 declaration:
   date: "2025-12-19"
   own:
-    quote: "Il a annoncé le 19 décembre 2025 son intention de se présenter"
+    quote: "annonce sa candidature à la présidence de la République"
     quote_lang: fr
     source_url: https://ruches.org/juan-branco
-    source_date: "2026-12-10"
-    last_checked: "2026-12-10"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
   news:
     outlet: "LCP"
@@ -22,8 +22,8 @@ profile:
   one_line: "Lawyer, writer and doctor of law. His candidacy is carried by the citizens' movement Les Ruches."
   background: "His page lists a doctorate in law in 2014, a research post in international law from 2015 and an oath taken in 2017."
   source_url: https://ruches.org/juan-branco
-  source_date: "2026-12-10"
-  last_checked: "2026-12-10"
+  source_date: "2026-12-12"
+  last_checked: "2026-12-12"
   source_date_is_retrieval: true
 positions:
   - topic: economy-jobs

@@ -22,6 +22,87 @@ key_dates:
     source_date: "2026-07-02"
     last_checked: "2026-12-05"
 also_declared:
+  - name: "Augustin Billetdoux"
+    sort_name: "Billetdoux Augustin"
+    sources:
+      - outlet: "LCP"
+        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+      - outlet: "franceinfo"
+        source_url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+  - name: "Joël Chevé"
+    sort_name: "Chevé Joël"
+    party: "La France adulte"
+    sources:
+      - outlet: "LCP"
+        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+      - outlet: "franceinfo"
+        source_url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+  - name: "Christian Collovati"
+    sort_name: "Collovati Christian"
+    sources:
+      - outlet: "LCP"
+        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+      - outlet: "franceinfo"
+        source_url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+  - name: "Sylvain Durif"
+    sort_name: "Durif Sylvain"
+    sources:
+      - outlet: "LCP"
+        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+      - outlet: "franceinfo"
+        source_url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+  - name: "Clara Egger"
+    sort_name: "Egger Clara"
+    party: "Solution démocratique"
+    sources:
+      - outlet: "LCP"
+        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+      - outlet: "franceinfo"
+        source_url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+  - name: "Anasse Kazib"
+    sort_name: "Kazib Anasse"
+    party: "Révolution permanente"
+    sources:
+      - outlet: "LCP"
+        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+      - outlet: "franceinfo"
+        source_url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+  - name: "Selma Labib"
+    sort_name: "Labib Selma"
+    party: "NPA-Révolutionnaires"
+    sources:
+      - outlet: "LCP"
+        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+      - outlet: "franceinfo"
+        source_url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
   - name: "Francis Lalanne"
     sort_name: "Lalanne Francis"
     party: "France Libre"
@@ -51,6 +132,65 @@ also_declared:
       source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
       source_date: "2026-12-03"
       last_checked: "2026-12-10"
+  - name: "Jean-François Legendre"
+    sort_name: "Legendre Jean-François"
+    party: "A nous maintenant"
+    sources:
+      - outlet: "LCP"
+        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+      - outlet: "franceinfo"
+        source_url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+  - name: "Mira Markovic"
+    sort_name: "Markovic Mira"
+    party: "Parti animaliste"
+    sources:
+      - outlet: "LCP"
+        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+      - outlet: "franceinfo"
+        source_url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+  - name: "Benoît Mathieu"
+    sort_name: "Mathieu Benoît"
+    sources:
+      - outlet: "LCP"
+        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+      - outlet: "franceinfo"
+        source_url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+  - name: "Antoine Mikolajczak"
+    sort_name: "Mikolajczak Antoine"
+    party: "Equinoxe"
+    sources:
+      - outlet: "LCP"
+        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+      - outlet: "franceinfo"
+        source_url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+  - name: "Manolo Mlekuz"
+    sort_name: "Mlekuz Manolo"
+    party: "Trajectoire"
+    sources:
+      - outlet: "LCP"
+        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+      - outlet: "franceinfo"
+        source_url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
   - name: "Florian Philippot"
     sort_name: "Philippot Florian"
     party: "Les Patriotes"
@@ -63,6 +203,17 @@ also_declared:
         source_url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart
         source_date: "2026-09-18"
         last_checked: "2026-12-10"
+  - name: "Gilles Platret"
+    sort_name: "Platret Gilles"
+    sources:
+      - outlet: "LCP"
+        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+      - outlet: "franceinfo"
+        source_url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
   - name: "Natacha Polony"
     sort_name: "Polony Natacha"
     sources:
@@ -85,6 +236,18 @@ also_declared:
         source_url: https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/
         source_date: "2026-11-09"
         last_checked: "2026-12-10"
+  - name: "Erwan Rohou"
+    sort_name: "Rohou Erwan"
+    party: "Mouvement écologiste indépendant"
+    sources:
+      - outlet: "LCP"
+        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+      - outlet: "franceinfo"
+        source_url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
   - name: "Fabien Roussel"
     sort_name: "Roussel Fabien"
     party: "Parti communiste français"
@@ -109,6 +272,18 @@ also_declared:
         source_url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart
         source_date: "2026-09-18"
         last_checked: "2026-12-10"
+  - name: "Dominique de Villepin"
+    sort_name: "Villepin Dominique de"
+    party: "La France humaniste"
+    sources:
+      - outlet: "LCP"
+        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
+      - outlet: "franceinfo"
+        source_url: https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html
+        source_date: "2026-12-03"
+        last_checked: "2026-12-12"
   - name: "Éric Zemmour"
     sort_name: "Zemmour Éric"
     party: "Reconquête"
