@@ -18,7 +18,7 @@ const people = await getCandidates(election.slug);
 const alsoCount = getAlsoDeclared(election).length;
 const compareIntro = [
   'Pick a topic to see one line per candidate. Candidates are in alphabetical order by surname.',
-  alsoCount > 0 ? `${people.length} of ${people.length + alsoCount} declared candidates are covered here; the rest are listed on the Candidates page.` : '',
+  alsoCount > 0 ? `${people.length} of the ${people.length + alsoCount} candidates we list are compared here; the others are named on the Candidates page.` : '',
 ]
   .filter(Boolean)
   .join(' ');
