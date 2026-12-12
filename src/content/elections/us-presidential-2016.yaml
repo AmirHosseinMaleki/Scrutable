@@ -80,14 +80,14 @@ rounds:
       - name: "Frank Atwood"
         share: 0.0
     source_url: https://www.fec.gov/resources/cms-content/documents/federalelections2016.pdf
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
     also_sources:
       - label: "Turnout: share of citizens aged 18 and over who reported voting (Census Bureau, Current Population Survey, table A-6)"
         source_url: https://www.census.gov/data/tables/time-series/demo/voting-and-registration/voting-historical-time-series.html
         source_date: "2025-04-24"
-        last_checked: "2026-11-22"
+        last_checked: "2026-12-12"
 winner:
   name: "Donald J. Trump"
   person: donald-trump
@@ -99,29 +99,29 @@ term_facts:
       - "Donald J. Trump, impeached on 18 December 2019 for abuse of power and obstruction of Congress; acquitted by the Senate."
       - "Donald J. Trump, impeached on 13 January 2021 for incitement of insurrection; acquitted by the Senate."
     source_url: https://history.house.gov/Institution/Impeachment/Impeachment-List/
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
   - status: found
     label: "Constitutional amendments ratified"
     items: []
     source_url: https://www.archives.gov/founding-docs/amendments-11-27
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
   - status: found
     label: "House of Representatives seats by party at the start of the term"
     items:
       - "Democrats: 194, Republicans: 241 (initial results for the 115th Congress, 2017–2019)."
     source_url: https://history.house.gov/Institution/Party-Divisions/Party-Divisions/
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
   - status: found
     label: "Senate seats by party at the start of the term"
     items:
       - "Democrats: 46, Republicans: 52, independents: 2 (115th Congress, as at 20 January 2017)."
     source_url: https://www.senate.gov/about/parties-leadership/party-division.shtml
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
