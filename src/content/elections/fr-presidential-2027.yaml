@@ -22,17 +22,6 @@ key_dates:
     source_date: "2026-07-02"
     last_checked: "2026-12-05"
 also_declared:
-  - name: "Karim Bouamrane"
-    sort_name: "Bouamrane Karim"
-    sources:
-      - outlet: "LCP"
-        source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
-        source_date: "2026-10-14"
-        last_checked: "2026-12-10"
-      - outlet: "Public Sénat"
-        source_url: https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque
-        source_date: "2026-10-14"
-        last_checked: "2026-12-10"
   - name: "Francis Lalanne"
     sort_name: "Lalanne Francis"
     party: "France Libre"
