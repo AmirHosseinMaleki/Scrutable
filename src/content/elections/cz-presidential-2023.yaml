@@ -31,14 +31,14 @@ rounds:
       - name: "Tomáš Zima"
         share: 0.55
     source_url: "https://volby.gov.cz/pls/prez2023/pe2?xjazyk=EN"
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
     also_sources:
       - label: "Voting days of both rounds (Czech Statistical Office election calendar)"
         source_url: "https://csu.gov.cz/volby-2023"
         source_date: "2023-01-19"
-        last_checked: "2026-11-22"
+        last_checked: "2026-12-12"
   - round: 2
     date: "2023-01-27"
     turnout: 70.25
@@ -49,14 +49,14 @@ rounds:
       - name: "Andrej Babiš"
         share: 41.67
     source_url: "https://volby.gov.cz/pls/prez2023/pe2?xjazyk=EN"
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
     also_sources:
       - label: "Voting days of both rounds (Czech Statistical Office election calendar)"
         source_url: "https://csu.gov.cz/volby-2023"
         source_date: "2023-01-19"
-        last_checked: "2026-11-22"
+        last_checked: "2026-12-12"
 term_ongoing: true
 winner:
   name: "Petr Pavel"
@@ -69,17 +69,17 @@ term_facts:
       - "Andrej Babiš (government in office from 15 December 2025)"
     source_url: "https://vlada.gov.cz/scripts/detail.php?pgid=1567"
     source_date: "2025-12-15"
-    last_checked: "2026-11-22"
+    last_checked: "2026-12-12"
     also_sources:
       - source_url: "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005011.htm"
         source_date: "2026-01-13"
-        last_checked: "2026-11-22"
+        last_checked: "2026-12-12"
   - status: "found"
     label: "Elections to the Chamber of Deputies during the term"
     items:
       - "3–4 October 2025"
     source_url: "https://csu.gov.cz/volby-2025"
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
     also_sources: []

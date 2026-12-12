@@ -9,4 +9,16 @@ key_dates:
     date: "2028-03-09"
     source_url: "https://www.psp.cz/eknih/2021ps/psse/stenprot/001schuz/s001001.htm"
     source_date: "2023-03-09"
-    last_checked: "2026-11-22"
+    last_checked: "2026-12-12"
+also_declared:
+  - name: "Miroslav Sládek"
+    sort_name: "Sládek Miroslav"
+    sources:
+      - outlet: "TN.cz"
+        source_url: "https://tn.nova.cz/zpravodajstvi/clanek/662100-miroslav-sladek-oznamil-kandidaturu-na-hrad-vladnou-nam-soudruzi-rekl"
+        source_date: "2026-11-25"
+        last_checked: "2026-12-12"
+      - outlet: "CNN Prima News"
+        source_url: "https://cnn.iprima.cz/turek-je-debil-rika-sladek-chce-kandidovat-na-hrad-osekat-parlament-a-vystoupit-z-nato-i-eu-528104"
+        source_date: "2026-11-25"
+        last_checked: "2026-12-12"

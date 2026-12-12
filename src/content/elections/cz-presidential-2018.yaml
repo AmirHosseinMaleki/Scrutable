@@ -33,14 +33,14 @@ rounds:
       - name: "Vratislav Kulhánek"
         share: 0.47
     source_url: "https://volby.gov.cz/pls/prez2018/pe2?xjazyk=EN"
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
     also_sources:
       - label: "Voting days of both rounds (Czech Statistical Office election calendar)"
         source_url: "https://csu.gov.cz/volby-2018"
         source_date: "2018-12-18"
-        last_checked: "2026-11-22"
+        last_checked: "2026-12-12"
   - round: 2
     date: "2018-01-26"
     turnout: 66.6
@@ -51,14 +51,14 @@ rounds:
       - name: "Jiří Drahoš"
         share: 48.63
     source_url: "https://volby.gov.cz/pls/prez2018/pe2?xjazyk=EN"
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
     also_sources:
       - label: "Voting days of both rounds (Czech Statistical Office election calendar)"
         source_url: "https://csu.gov.cz/volby-2018"
         source_date: "2018-12-18"
-        last_checked: "2026-11-22"
+        last_checked: "2026-12-12"
 winner:
   name: "Miloš Zeman"
   person: "milos-zeman"
@@ -71,20 +71,20 @@ term_facts:
       - "Petr Fiala (17 December 2021 – 15 December 2025)"
     source_url: "https://vlada.gov.cz/cz/clenove-vlady/historie-minulych-vlad/prehled-vlad-cr/1993-2017-cr/andrej-babis-i/prehled-clenu-vlady-andreje-babise-13-12-2017-27-06-2018-166989/"
     source_date: "2018-06-27"
-    last_checked: "2026-11-22"
+    last_checked: "2026-12-12"
     also_sources:
       - source_url: "https://vlada.gov.cz/cz/clenove-vlady/historie-minulych-vlad/prehled-vlad-cr/1993-2018-cr/andrej-babis-ii/prehled-clenu-vlady-andreje-babise-27-6-2018-trva-175411/"
         source_date: "2021-12-17"
-        last_checked: "2026-11-22"
+        last_checked: "2026-12-12"
       - source_url: "https://vlada.gov.cz/scripts/detail.php?pgid=1567"
         source_date: "2025-12-15"
-        last_checked: "2026-11-22"
+        last_checked: "2026-12-12"
   - status: "found"
     label: "Elections to the Chamber of Deputies during the term"
     items:
       - "8–9 October 2021"
     source_url: "https://volby.gov.cz/pls/ps2021/ps?xjazyk=EN"
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
     also_sources: []
