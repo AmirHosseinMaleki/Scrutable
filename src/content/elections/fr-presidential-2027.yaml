@@ -28,11 +28,11 @@ also_declared:
       - outlet: "LCP"
         source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
         source_date: "2026-10-14"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
       - outlet: "Public Sénat"
         source_url: https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque
         source_date: "2026-10-14"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
   - name: "Francis Lalanne"
     sort_name: "Lalanne Francis"
     party: "France Libre"
@@ -40,11 +40,11 @@ also_declared:
       - outlet: "LCP"
         source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
         source_date: "2026-10-14"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
       - outlet: "Public Sénat"
         source_url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart
         source_date: "2026-09-18"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
   - name: "Marine Le Pen"
     sort_name: "Le Pen Marine"
     party: "Rassemblement national"
@@ -52,16 +52,16 @@ also_declared:
       - outlet: "LCP"
         source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
         source_date: "2026-10-14"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
       - outlet: "Public Sénat"
         source_url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart
         source_date: "2026-09-18"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
     note:
       text: "She has announced her candidacy while awaiting the decision on her appeal to the Court of Cassation."
       source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
-      source_date: "2026-11-14"
-      last_checked: "2026-11-17"
+      source_date: "2026-12-03"
+      last_checked: "2026-12-10"
   - name: "Florian Philippot"
     sort_name: "Philippot Florian"
     party: "Les Patriotes"
@@ -69,33 +69,33 @@ also_declared:
       - outlet: "LCP"
         source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
         source_date: "2026-10-14"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
       - outlet: "Public Sénat"
         source_url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart
         source_date: "2026-09-18"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
   - name: "Natacha Polony"
     sort_name: "Polony Natacha"
     sources:
       - outlet: "LCP"
         source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
         source_date: "2026-10-14"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
       - outlet: "Public Sénat"
         source_url: https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque
         source_date: "2026-10-14"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
   - name: "Teddy Riner"
     sort_name: "Riner Teddy"
     sources:
       - outlet: "Public Sénat"
         source_url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-judoka-teddy-riner-se-lance-dans-la-course-a-lelysee-au-milieu-dune-multitude-de-candidats
         source_date: "2026-11-09"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
       - outlet: "Toute l'Europe"
         source_url: https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/
         source_date: "2026-11-09"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
   - name: "Fabien Roussel"
     sort_name: "Roussel Fabien"
     party: "Parti communiste français"
@@ -103,11 +103,11 @@ also_declared:
       - outlet: "LCP"
         source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
         source_date: "2026-10-14"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
       - outlet: "Public Sénat"
         source_url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart
         source_date: "2026-09-18"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
   - name: "Marine Tondelier"
     sort_name: "Tondelier Marine"
     party: "Les Écologistes"
@@ -115,11 +115,11 @@ also_declared:
       - outlet: "LCP"
         source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
         source_date: "2026-10-14"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
       - outlet: "Public Sénat"
         source_url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart
         source_date: "2026-09-18"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
   - name: "Éric Zemmour"
     sort_name: "Zemmour Éric"
     party: "Reconquête"
@@ -127,8 +127,8 @@ also_declared:
       - outlet: "LCP"
         source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
         source_date: "2026-10-14"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"
       - outlet: "Public Sénat"
         source_url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart
         source_date: "2026-09-18"
-        last_checked: "2026-11-17"
+        last_checked: "2026-12-10"

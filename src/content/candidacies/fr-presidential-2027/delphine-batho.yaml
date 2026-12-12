@@ -8,21 +8,21 @@ declaration:
     quote: "Ma candidature à l’élection présidentielle est au service d’une cause vitale"
     quote_lang: fr
     source_url: https://www.delphinebatho.fr/mon-parcours/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   news:
     outlet: "LCP"
     source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
     source_date: "2026-10-14"
-    last_checked: "2026-11-17"
+    last_checked: "2026-12-10"
 profile:
   party: "Génération Écologie"
   one_line: "Elected deputy for Deux-Sèvres in 2007 and re-elected five times. Was Minister of Ecology, Sustainable Development and Energy from 2012."
   background: "Her own page lists roles from 1990, as president of a high-school students' union, to 2025, as a member of the National Assembly's defence committee."
   source_url: https://www.delphinebatho.fr/mon-parcours/
-  source_date: "2026-11-17"
-  last_checked: "2026-11-17"
+  source_date: "2026-12-10"
+  last_checked: "2026-12-10"
   source_date_is_retrieval: true
 positions:
   - topic: economy-jobs
@@ -31,8 +31,8 @@ positions:
     quote: "peut créer 1 million d’emplois durables et non délocalisables"
     quote_lang: fr
     source_url: https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: pensions-health
     status: found
@@ -40,22 +40,22 @@ positions:
     quote: "Mettre fin aux déserts médicaux"
     quote_lang: fr
     source_url: https://www.delphinebatho.fr/priorites/la-pleine-sante/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: security-justice
     status: not_found
-    checked_on: "2026-11-17"
+    checked_on: "2026-12-10"
   - topic: immigration
     status: not_found
-    checked_on: "2026-11-17"
+    checked_on: "2026-12-10"
   - topic: climate-energy
     status: found
     summary: "Her first proposal on climate security is to take climate change seriously. The same page lists civil protection, energy bills and collective geothermal power."
     quote: "Prendre enfin au sérieux le changement climatique"
     quote_lang: fr
     source_url: https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
 promises: []

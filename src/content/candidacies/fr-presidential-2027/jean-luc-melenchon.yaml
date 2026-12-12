@@ -9,21 +9,21 @@ declaration:
     quote: "C’est le sens de ma candidature à l’élection présidentielle"
     quote_lang: fr
     source_url: https://melenchon2027.fr/lettre-au-peuple-de-france/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   news:
     outlet: "LCP"
     source_url: https://lcp.fr/actualites/presidentielle-jean-luc-melenchon-officialise-sa-candidature-pour-2027-435851
     source_date: "2026-05-03"
-    last_checked: "2026-11-17"
+    last_checked: "2026-12-10"
 profile:
   party: "La France insoumise"
   one_line: "Candidate of La France insoumise for the 2027 presidential election."
   background: "The party's own site asks supporters to back his candidacy."
   source_url: https://lafranceinsoumise.fr/
-  source_date: "2026-11-17"
-  last_checked: "2026-11-17"
+  source_date: "2026-12-10"
+  last_checked: "2026-12-10"
   source_date_is_retrieval: true
 positions:
   - topic: economy-jobs
@@ -32,17 +32,17 @@ positions:
     quote: "Rendre l’impôt sur le revenu plus progressif avec un barème à 14 tranches"
     quote_lang: fr
     source_url: https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: pensions-health
     status: found
-    summary: "Lead pension measure: repeal the reform that raised the retirement age to 64, then lower the age. Health measures in the book include rebuilding public hospitals and acting against medical deserts."
+    summary: "Lead pension measure: repeal the reform that raised the retirement age to 64, then lower the age. The same chapter proposes reimbursing prescribed health care at 100%."
     quote: "Abroger la réforme Macron passant l’âge de départ à la retraite à 64 ans"
     quote_lang: fr
     source_url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: security-justice
     status: found
@@ -50,8 +50,8 @@ positions:
     quote: "Élaborer une nouvelle stratégie antiterroriste"
     quote_lang: fr
     source_url: https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: immigration
     status: found
@@ -59,8 +59,8 @@ positions:
     quote: "Garantir le droit du sol intégral à tous les enfants nés en France"
     quote_lang: fr
     source_url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: climate-energy
     status: found
@@ -68,7 +68,7 @@ positions:
     quote: "Inscrire dans la Constitution le principe de la « règle verte »"
     quote_lang: fr
     source_url: https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
 promises: []

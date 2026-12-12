@@ -9,21 +9,21 @@ declaration:
     quote: "Il a annoncé le 19 décembre 2025 son intention de se présenter"
     quote_lang: fr
     source_url: https://ruches.org/juan-branco
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   news:
     outlet: "LCP"
     source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
-    source_date: "2026-11-14"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-03"
+    last_checked: "2026-12-10"
 profile:
   party: "Les Ruches"
   one_line: "Lawyer, writer and doctor of law. His candidacy is carried by the citizens' movement Les Ruches."
   background: "His page lists a doctorate in law in 2014, a research post in international law from 2015 and an oath taken in 2017."
   source_url: https://ruches.org/juan-branco
-  source_date: "2026-11-17"
-  last_checked: "2026-11-17"
+  source_date: "2026-12-10"
+  last_checked: "2026-12-10"
   source_date_is_retrieval: true
 positions:
   - topic: economy-jobs
@@ -32,17 +32,17 @@ positions:
     quote: "Le gouvernorat de la Banque de France fera l’objet d’une élection"
     quote_lang: fr
     source_url: https://ruches.org/le-projet
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: pensions-health
     status: found
-    summary: "On pensions, the first rules measure aligns retirement schemes and their rates of return within and between generations. On health, the first measure is an emergency plan to end medical deserts."
+    summary: "On pensions, one measure aligns retirement schemes and their rates of return within and between generations. On health, the first measure of its section is an emergency plan to end medical deserts."
     quote: "Alignement des régimes de retraite et des taux de retour intra et intergénérationnel"
     quote_lang: fr
     source_url: https://ruches.org/le-projet
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: security-justice
     status: found
@@ -50,17 +50,17 @@ positions:
     quote: "Absorption du Conseil Supérieur de la Magistrature (CSM) par le Défenseur des peuples"
     quote_lang: fr
     source_url: https://ruches.org/le-projet
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: immigration
     status: found
-    summary: "The first measure on the subject is a form of asylum granted by a citizens' commission to freedom fighters. The Interior section adds objective integration criteria for foreigners and conditions on family reunification."
+    summary: "One measure creates a form of asylum granted by a citizens' commission to freedom fighters. The Interior section adds objective integration criteria for foreigners and conditions on family reunification."
     quote: "Création d’un asile attribuable par commission citoyenne au profit des combattants de la liberté"
     quote_lang: fr
     source_url: https://ruches.org/le-projet
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: climate-energy
     status: found
@@ -68,7 +68,7 @@ positions:
     quote: "Le Commissaire au Plan aura l’initiative d’un projet de loi organique"
     quote_lang: fr
     source_url: https://ruches.org/le-projet
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
 promises: []
