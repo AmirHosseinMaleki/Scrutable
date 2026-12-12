@@ -25,11 +25,21 @@ profile:
   source_date_is_retrieval: true
 positions:
   - topic: economy-jobs
-    status: not_found
-    checked_on: "2026-11-17"
+    status: found
+    summary: "Says recovery requires leaving the EU, the euro and NATO to regain control of money, trade borders and capital. Also proposes abolishing the regions and their councils, saving an estimated 5 billion euros a year."
+    quote: "la France doit impérativement reprendre le contrôle de sa monnaie, de ses taux d’intérêt, de ses frontières commerciales et de ses capitaux"
+    quote_lang: fr
+    source_url: https://upr.fr/actualites/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026
+    source_date: "2026-12-09"
+    last_checked: "2026-12-12"
   - topic: pensions-health
-    status: not_found
-    checked_on: "2026-11-17"
+    status: found
+    summary: "Rules out cutting staff in local public services, including hospitals."
+    quote: "écarte toute réduction des effectifs des agents des services publics de proximité (hôpitaux, police, gendarmerie, écoles)"
+    quote_lang: fr
+    source_url: https://upr.fr/actualites/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026
+    source_date: "2026-12-09"
+    last_checked: "2026-12-12"
   - topic: security-justice
     status: not_found
     checked_on: "2026-12-10"
