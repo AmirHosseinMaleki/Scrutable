@@ -1,5 +1,5 @@
 # Real result. Popular-vote shares and electoral votes as compiled by the Federal Election Commission from state election offices; turnout from the Census Bureau (see also_sources).
-# The 2024 FEC file prints counts only: shares are calculated here from the official counts (candidate votes divided by total votes, rounded to 2 decimals).
+# 2024 shares are the official counts divided by the total (rounded to 2 decimals); they match the percentages printed in the FEC file.
 country: us
 kind: presidential
 name: "United States presidential election 2024"
@@ -68,12 +68,12 @@ rounds:
         share: 0.0
     source_url: https://www.fec.gov/documents/5644/2024presgeresults.pdf
     source_date: "2025-01-16"
-    last_checked: "2026-11-22"
+    last_checked: "2026-12-12"
     also_sources:
       - label: "Turnout: share of citizens aged 18 and over who reported voting (Census Bureau, Current Population Survey, table A-6)"
         source_url: https://www.census.gov/data/tables/time-series/demo/voting-and-registration/voting-historical-time-series.html
         source_date: "2025-04-24"
-        last_checked: "2026-11-22"
+        last_checked: "2026-12-12"
 winner:
   name: "Donald J. Trump"
   person: donald-trump
@@ -83,29 +83,29 @@ term_facts:
     label: "Impeachments of the president by the House of Representatives"
     items: []
     source_url: https://history.house.gov/Institution/Impeachment/Impeachment-List/
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
   - status: found
     label: "Constitutional amendments ratified"
     items: []
     source_url: https://www.archives.gov/founding-docs/amendments-11-27
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
   - status: found
     label: "House of Representatives seats by party at the start of the term"
     items:
       - "Democrats: 215, Republicans: 220 (initial results for the 119th Congress, 2025–2027)."
     source_url: https://history.house.gov/Institution/Party-Divisions/Party-Divisions/
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
   - status: found
     label: "Senate seats by party at the start of the term"
     items:
       - "Democrats: 45, Republicans: 53, independents: 2 (119th Congress, as at 20 January 2025)."
     source_url: https://www.senate.gov/about/parties-leadership/party-division.shtml
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true

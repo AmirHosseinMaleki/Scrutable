@@ -73,14 +73,14 @@ rounds:
       - name: "Jack Fellure"
         share: 0.0
     source_url: https://www.fec.gov/documents/1689/federalelections2012.pdf
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
     also_sources:
       - label: "Turnout: share of citizens aged 18 and over who reported voting (Census Bureau, Current Population Survey, table A-6)"
         source_url: https://www.census.gov/data/tables/time-series/demo/voting-and-registration/voting-historical-time-series.html
         source_date: "2025-04-24"
-        last_checked: "2026-11-22"
+        last_checked: "2026-12-12"
 winner:
   name: "Barack Obama"
   person: barack-obama
@@ -90,29 +90,29 @@ term_facts:
     label: "Impeachments of the president by the House of Representatives"
     items: []
     source_url: https://history.house.gov/Institution/Impeachment/Impeachment-List/
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
   - status: found
     label: "Constitutional amendments ratified"
     items: []
     source_url: https://www.archives.gov/founding-docs/amendments-11-27
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
   - status: found
     label: "House of Representatives seats by party at the start of the term"
     items:
       - "Democrats: 201, Republicans: 234 (initial results for the 113th Congress, 2013–2015)."
     source_url: https://history.house.gov/Institution/Party-Divisions/Party-Divisions/
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
   - status: found
     label: "Senate seats by party at the start of the term"
     items:
       - "Democrats: 53, Republicans: 45, independents: 2 (113th Congress, as at 20 January 2013)."
     source_url: https://www.senate.gov/about/parties-leadership/party-division.shtml
-    source_date: "2026-11-22"
-    last_checked: "2026-11-22"
+    source_date: "2026-12-12"
+    last_checked: "2026-12-12"
     source_date_is_retrieval: true
