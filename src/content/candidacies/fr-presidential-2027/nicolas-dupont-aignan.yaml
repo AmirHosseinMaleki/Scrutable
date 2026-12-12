@@ -9,21 +9,21 @@ declaration:
     quote: "a officiellement annoncé, sa candidature à l’élection présidentielle de 2027"
     quote_lang: fr
     source_url: https://www.debout-la-france.fr/nicolas-dupont-aignan/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   news:
     outlet: "Public Sénat"
     source_url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart
     source_date: "2026-09-18"
-    last_checked: "2026-11-17"
+    last_checked: "2026-12-10"
 profile:
   party: "Debout la France"
   one_line: "Founder and president of Debout la France. Elected mayor of Yerres in 1995 and deputy from 1997 to 2024."
   background: "His party's page says he stood in the presidential elections of 2012, 2017 and 2022."
   source_url: https://www.debout-la-france.fr/nicolas-dupont-aignan/
-  source_date: "2026-11-17"
-  last_checked: "2026-11-17"
+  source_date: "2026-12-10"
+  last_checked: "2026-12-10"
   source_date_is_retrieval: true
 positions:
   - topic: economy-jobs
@@ -32,8 +32,8 @@ positions:
     quote: "Diminuer pour tous massivement le coût de l’énergie"
     quote_lang: fr
     source_url: https://www.debout-la-france.fr/projet/economie-travail/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: pensions-health
     status: found
@@ -41,8 +41,8 @@ positions:
     quote: "Indexer les retraites à minima sur l’inflation"
     quote_lang: fr
     source_url: https://www.debout-la-france.fr/projet/retraites/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: security-justice
     status: found
@@ -50,8 +50,8 @@ positions:
     quote: "Déployer l’armée aux frontières"
     quote_lang: fr
     source_url: https://www.debout-la-france.fr/projet/securite/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: immigration
     status: found
@@ -59,8 +59,8 @@ positions:
     quote: "Rétablir le contrôle aux frontières en sortant de Schengen"
     quote_lang: fr
     source_url: https://www.debout-la-france.fr/projet/immigration-et-assimilation/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: climate-energy
     status: found
@@ -68,7 +68,7 @@ positions:
     quote: "Conforter une énergie électrique décarbonnée"
     quote_lang: fr
     source_url: https://www.debout-la-france.fr/projet/environnement-energie/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
 promises: []

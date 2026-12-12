@@ -9,19 +9,19 @@ declaration:
     quote_lang: fr
     source_url: https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf
     source_date: "2026-06-26"
-    last_checked: "2026-11-17"
+    last_checked: "2026-12-10"
   news:
     outlet: "LCP"
     source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
     source_date: "2026-10-14"
-    last_checked: "2026-11-17"
+    last_checked: "2026-12-10"
 profile:
   party: "Lutte ouvrière"
   one_line: "Spokesperson of Lutte ouvrière and a teacher at a lycée in Aubervilliers."
   background: "On her campaign site she says she is not a professional politician and earns her living as a teacher."
   source_url: https://www.nathalie-arthaud.info/
-  source_date: "2026-11-17"
-  last_checked: "2026-11-17"
+  source_date: "2026-12-10"
+  last_checked: "2026-12-10"
   source_date_is_retrieval: true
 positions:
   - topic: economy-jobs
@@ -31,7 +31,7 @@ positions:
     quote_lang: fr
     source_url: https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf
     source_date: "2026-06-26"
-    last_checked: "2026-11-17"
+    last_checked: "2026-12-10"
   - topic: pensions-health
     status: found
     summary: "She calls for pensions to rise with prices. She also proposes that the profits of oil and arms companies be confiscated, with the money going to hospitals and schools."
@@ -39,10 +39,10 @@ positions:
     quote_lang: fr
     source_url: https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf
     source_date: "2026-06-26"
-    last_checked: "2026-11-17"
+    last_checked: "2026-12-10"
   - topic: security-justice
     status: not_found
-    checked_on: "2026-11-17"
+    checked_on: "2026-12-10"
   - topic: immigration
     status: found
     summary: "She calls for all undocumented people to be given legal status. She also calls for freedom of movement and settlement for everyone."
@@ -50,8 +50,8 @@ positions:
     quote_lang: fr
     source_url: https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf
     source_date: "2026-06-26"
-    last_checked: "2026-11-17"
+    last_checked: "2026-12-10"
   - topic: climate-energy
     status: not_found
-    checked_on: "2026-11-17"
+    checked_on: "2026-12-10"
 promises: []

@@ -8,21 +8,21 @@ declaration:
     quote: "Je suis candidat à la présidence de la République française"
     quote_lang: fr
     source_url: https://francoisruffin.fr/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   news:
     outlet: "Public Sénat"
     source_url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart
     source_date: "2026-09-18"
-    last_checked: "2026-11-17"
+    last_checked: "2026-12-10"
 profile:
   party: "Debout"
   one_line: "Deputy for the Somme."
   background: "LCP reports that he said he would run alone if there is no primary."
   source_url: https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373
   source_date: "2026-10-14"
-  last_checked: "2026-11-17"
+  last_checked: "2026-12-10"
 positions:
   - topic: economy-jobs
     status: found
@@ -30,17 +30,17 @@ positions:
     quote: "nous indexerons les salaires sur l’inflation"
     quote_lang: fr
     source_url: https://nouspresident.fr/statut-travailleurs-essentiels/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: pensions-health
     status: found
-    summary: "The first pension proposal is to grant extra pension quarters. The same page proposes early retirement to compensate for hard working conditions."
+    summary: "The page proposes a right to early retirement to compensate for hard working conditions. It also proposes extra pension quarters for work in jobs exposed to hard conditions."
     quote: "accorder des trimestres supplémentaires pour la retraite"
     quote_lang: fr
     source_url: https://nouspresident.fr/statut-travailleurs-essentiels/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: security-justice
     status: found
@@ -48,19 +48,19 @@ positions:
     quote: "en abrogeant notamment le pouvoir de nomination des magistrats du parquet par le Gouvernement"
     quote_lang: fr
     source_url: https://nouspresident.fr/separation-argent-etat/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
   - topic: immigration
     status: not_found
-    checked_on: "2026-11-17"
+    checked_on: "2026-12-10"
   - topic: climate-energy
     status: found
     summary: "The first proposal under \"leaving fossil fuels\" is a general mobilisation to renovate homes, with a goal of 800,000 major renovations a year. Another proposes expanding social car leasing."
     quote: "Nous Président, nous organiserons la mobilisation générale pour la rénovation des logements"
     quote_lang: fr
     source_url: https://nouspresident.fr/travaillisme-ecologique/
-    source_date: "2026-11-17"
-    last_checked: "2026-11-17"
+    source_date: "2026-12-10"
+    last_checked: "2026-12-10"
     source_date_is_retrieval: true
 promises: []
