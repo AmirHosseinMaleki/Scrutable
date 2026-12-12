@@ -2,7 +2,10 @@
 election: fr-presidential-2027
 person: francois-ruffin
 sample: false
-status: declared
+# Withdrew on 21 November 2026, so the site no longer shows this candidacy. Sources:
+# https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de (21 November 2026)
+# https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/ (checked 12 December 2026)
+status: withdrawn
 declaration:
   own:
     quote: "Je suis candidat à la présidence de la République française"
