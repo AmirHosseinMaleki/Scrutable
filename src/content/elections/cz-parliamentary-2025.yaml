@@ -38,7 +38,7 @@ rounds:
         seats: 0
     source_url: "https://volby.gov.cz/appdata/ps2025/odata/vysledky.xml"
     source_date: "2025-10-05"
-    last_checked: "2026-11-22"
+    last_checked: "2026-12-12"
 winner:
   name: "ANO 2011"
 term_ongoing: true
@@ -50,11 +50,11 @@ term_facts:
       - "Government in office from 15 December 2025"
     source_url: "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005011.htm"
     source_date: "2026-01-13"
-    last_checked: "2026-11-22"
+    last_checked: "2026-12-12"
     also_sources:
       - source_url: "https://vlada.gov.cz/en/vlada/"
-        source_date: "2026-11-22"
-        last_checked: "2026-11-22"
+        source_date: "2026-12-12"
+        last_checked: "2026-12-12"
         source_date_is_retrieval: true
   - status: "found"
     label: "Confidence vote in the Chamber of Deputies"
@@ -62,5 +62,5 @@ term_facts:
       - "15 January 2026: 108 of the 199 deputies present voted in favour"
     source_url: "https://www.psp.cz/zprava/21547"
     source_date: "2026-01-15"
-    last_checked: "2026-11-22"
+    last_checked: "2026-12-12"
     also_sources: []
