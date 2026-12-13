@@ -36,7 +36,7 @@ describe('indicatorRows', () => {
     const rows = indicatorRows(all, { first: 2011, last: 2014 }, true);
     expect(rows[0]!.text).toBe('10.0% in 2010, 7.0% in 2012.');
     expect(rows[3]!.text).toBe('7.5% a year on average, 2011 to 2012.');
-    expect(indicatorRows(all, { first: 2013, last: 2016 }, true)[0]!.missing).toBe(true);
+    expect(indicatorRows(all, { first: 2013, last: 2016 }, true)[0]).toMatchObject({ missing: true, text: 'No figure for this term is published yet.' });
   });
 
   it('says so when a finished term lacks a year, and keeps all four rows', () => {
