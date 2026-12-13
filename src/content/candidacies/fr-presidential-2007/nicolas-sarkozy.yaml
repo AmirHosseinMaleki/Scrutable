@@ -1,11 +1,13 @@
+# Read on 13 December 2026: two Institut Thomas More reports. The November 2007 one rates promises only six months
+# into the term; the March 2012 one prints scores by theme, not a verdict for each promise. Left empty.
 election: fr-presidential-2007
 person: nicolas-sarkozy
 sample: false
 status: official
 promises:
   - status: not_found
-    checked_on: "2026-12-05"
+    checked_on: "2026-12-13"
   - status: not_found
-    checked_on: "2026-12-05"
+    checked_on: "2026-12-13"
   - status: not_found
-    checked_on: "2026-12-05"
+    checked_on: "2026-12-13"

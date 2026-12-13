@@ -1,11 +1,25 @@
+# Rule: no tracker, so the first three entries of the programme's opening list of commitments, in its order.
+# Read in the copy published on elysee.fr, dated 25 March 2002.
 election: fr-presidential-2002
 person: jacques-chirac
 sample: false
 status: official
 promises:
-  - status: not_found
-    checked_on: "2026-12-05"
-  - status: not_found
-    checked_on: "2026-12-05"
-  - status: not_found
-    checked_on: "2026-12-05"
+  - status: pledge
+    text: 'Put a stop to violence.'
+    document: "His programme, My commitment to France (March 2002), opening list of commitments"
+    source_url: https://www.elysee.fr/front/pdf/elysee-module-9944-fr.pdf
+    source_date: "2002-03-25"
+    last_checked: "2026-12-13"
+  - status: pledge
+    text: 'Renew the forms of solidarity that hold the nation together.'
+    document: "His programme, My commitment to France (March 2002), opening list of commitments"
+    source_url: https://www.elysee.fr/front/pdf/elysee-module-9944-fr.pdf
+    source_date: "2002-03-25"
+    last_checked: "2026-12-13"
+  - status: pledge
+    text: 'Restore equal opportunity at school.'
+    document: "His programme, My commitment to France (March 2002), opening list of commitments"
+    source_url: https://www.elysee.fr/front/pdf/elysee-module-9944-fr.pdf
+    source_date: "2002-03-25"
+    last_checked: "2026-12-13"

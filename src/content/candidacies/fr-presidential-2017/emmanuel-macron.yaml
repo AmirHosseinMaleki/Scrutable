@@ -7,6 +7,7 @@ promises:
     text: "Increase employees' purchasing power."
     outcome: kept
     rated_by: "LCP (Assemblée nationale)"
+    what_happened: "Employees' unemployment and health contributions were removed in 2018. Overtime pay was also freed from contributions and, up to 5,000 euros a year, from income tax."
     source_url: https://lcp.fr/actualites/2017-2022-le-president-a-t-il-tenu-les-engagements-du-candidat-106435
     source_date: "2022-03-16"
     last_checked: "2026-12-05"
@@ -14,6 +15,7 @@ promises:
     text: "Open unemployment benefits to people who resign and to the self-employed."
     outcome: partly_kept
     rated_by: "LCP (Assemblée nationale)"
+    what_happened: "The right was created, but a list of conditions limits it both for people who resign and for the self-employed."
     source_url: https://lcp.fr/actualites/2017-2022-le-president-a-t-il-tenu-les-engagements-du-candidat-106435
     source_date: "2022-03-16"
     last_checked: "2026-12-05"
@@ -21,6 +23,7 @@ promises:
     text: "Create a universal pension system."
     outcome: broken
     rated_by: "LCP (Assemblée nationale)"
+    what_happened: "The reform passed a first reading in the National Assembly in March 2020, was stopped by the COVID-19 pandemic and did not return to Parliament."
     source_url: https://lcp.fr/actualites/2017-2022-le-president-a-t-il-tenu-les-engagements-du-candidat-106435
     source_date: "2022-03-16"
     last_checked: "2026-12-05"

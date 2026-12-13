@@ -1,11 +1,28 @@
+# Rule: the term is running, so nothing is rated. The summary page groups pledges under three pacts (generations,
+# production, the Republic): the first stated target of each. The statement prints no publication date.
 election: fr-presidential-2022
 person: emmanuel-macron
 sample: false
 status: official
 promises:
-  - status: not_found
-    checked_on: "2026-12-05"
-  - status: not_found
-    checked_on: "2026-12-05"
-  - status: not_found
-    checked_on: "2026-12-05"
+  - status: pledge
+    text: 'Give priority at school to the basics, maths and French.'
+    document: "His statement to voters for the 2022 first round, summary page"
+    source_url: https://www.cnccep.fr/pdfs/Candidat-07-Emmanuel-Macron-Declaration.pdf
+    source_date: "2026-12-13"
+    last_checked: "2026-12-13"
+    source_date_is_retrieval: true
+  - status: pledge
+    text: 'Triple the yearly tax-free bonus that employers can pay, known as the "Macron bonus".'
+    document: "His statement to voters for the 2022 first round, summary page"
+    source_url: https://www.cnccep.fr/pdfs/Candidat-07-Emmanuel-Macron-Declaration.pdf
+    source_date: "2026-12-13"
+    last_checked: "2026-12-13"
+    source_date_is_retrieval: true
+  - status: pledge
+    text: 'Create a new border force and continue reforming the Schengen open-border area.'
+    document: "His statement to voters for the 2022 first round, summary page"
+    source_url: https://www.cnccep.fr/pdfs/Candidat-07-Emmanuel-Macron-Declaration.pdf
+    source_date: "2026-12-13"
+    last_checked: "2026-12-13"
+    source_date_is_retrieval: true
