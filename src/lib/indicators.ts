@@ -83,6 +83,7 @@ export function indicatorRows(series: Series[], years: TermYears, ongoing: boole
     if (!s || s.status === 'not_found') return { ...row, text: 'Not added', missing: true, checked_on: s?.checked_on };
     const text = describe(MODE[id], s.values, years, ongoing);
     const source = { source_url: s.source_url, source_date: s.source_date, last_checked: s.last_checked, source_date_is_retrieval: s.source_date_is_retrieval };
-    return { ...row, text: text ?? 'The source has no figures for all of these years.', missing: text === undefined, measure: s.measure, source };
+    const gap = ongoing ? 'No figure for this term is published yet.' : 'The source has no figures for all of these years.';
+    return { ...row, text: text ?? gap, missing: text === undefined, measure: s.measure, source };
   });
 }
