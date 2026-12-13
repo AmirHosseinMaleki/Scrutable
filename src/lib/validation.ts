@@ -1,4 +1,4 @@
-import { collections, type CollectionName } from '../content/schemas';
+import { collections, INDICATOR_IDS, type CollectionName } from '../content/schemas';
 import { collectFacts, collectStrings } from './sources';
 import { daysBetween, STALE_AFTER_DAYS } from './dates';
 
@@ -41,7 +41,7 @@ export function validateContent(content: Loaded, today: string, options: Options
   const add = (level: Issue['level'], file: string, message: string) => issues.push({ level, file, message });
 
   // 1. Schemas -----------------------------------------------------------------------------
-  const ok: Record<CollectionName, Parsed[]> = { countries: [], elections: [], people: [], candidacies: [], topics: [] };
+  const ok: Record<CollectionName, Parsed[]> = { countries: [], elections: [], people: [], candidacies: [], topics: [], indicators: [] };
   for (const name of Object.keys(collections) as CollectionName[]) {
     for (const entry of content[name]) {
       const result = collections[name].schema.safeParse(entry.data);
@@ -135,6 +135,22 @@ export function validateContent(content: Loaded, today: string, options: Options
     if (!entry.id.startsWith(`${data.country}/`)) add('error', entry.file, `topics must live in topics/${data.country}/`);
   }
 
+  const currentYear = Number(today.slice(0, 4));
+  for (const { entry, data } of ok.indicators) {
+    if (!countries.has(entry.id)) add('error', entry.file, `indicators file must be named after a country; "${entry.id}" does not exist`);
+    if (!data.shown) continue;
+    const series = data.series as { id: string; status: string; values?: Record<string, number> }[];
+    for (const id of INDICATOR_IDS) {
+      const n = series.filter((s) => s.id === id).length;
+      if (n !== 1) add('error', entry.file, `series "${id}" appears ${n} times; every country needs exactly one (use status: not_found for a gap)`);
+    }
+    for (const s of series) {
+      for (const year of Object.keys(s.values ?? {})) {
+        if (Number(year) >= currentYear) add('error', entry.file, `series "${s.id}": ${year} is not a finished year`);
+      }
+    }
+  }
+
   const upcomingPerCountry = new Map<string, number>();
   for (const { entry, data } of ok.elections) {
     if (!countries.has(data.country)) add('error', entry.file, `country "${data.country}" does not exist`);
@@ -223,6 +239,12 @@ export function validateContent(content: Loaded, today: string, options: Options
       if (!isWinner) add('error', entry.file, 'only the winner of a past election has a candidacy file (with promises)');
       if (isWinner && data.promises.length !== PROMISES_PER_WINNER) {
         add('error', entry.file, `winners have exactly ${PROMISES_PER_WINNER} promise slots (use status: not_found for a gap); found ${data.promises.length}`);
+      }
+      const kinds = new Set((data.promises as { status: string }[]).map((p) => p.status));
+      // One rule per term: a tracker's verdicts, or the winner's own pledges, never a mix of the two.
+      if (kinds.has('found') && kinds.has('pledge')) add('error', entry.file, 'promises: do not mix rated promises and unrated pledges');
+      if (kinds.has('found') && (election.data.term?.ongoing || election.data.term_ongoing)) {
+        add('error', entry.file, 'promises: a running term is not rated (use status: pledge or not_found)');
       }
     }
   }

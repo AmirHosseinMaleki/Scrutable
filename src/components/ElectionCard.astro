@@ -3,22 +3,26 @@ import Card from './Card.astro';
 import Badge from './Badge.astro';
 import Expandable from './Expandable.astro';
 import SourceLink from './SourceLink.astro';
-import type { Candidacy, Election } from '../content/schemas';
+import type { Candidacy, Election, Indicators } from '../content/schemas';
 import { formatDate } from '../lib/dates';
+import type { IndicatorRow, TermYears } from '../lib/indicators';
 import { kindInfo, type DatedElection } from '../lib/story';
 
 interface Props {
   election: DatedElection<Election & { slug: string }>;
   /** The winner's candidacy, which holds the 3 headline promises. */
   winner?: Candidacy;
+  /** The numbers for the term, or why this country shows none. */
+  numbers?:
+    | Extract<Indicators, { shown: false }>
+    | { shown: true; takes_office: Extract<Indicators, { shown: true }>['takes_office']; years: TermYears; ongoing: boolean; rows: IndicatorRow[] };
   /** Slugs of people who are candidates today: their names link to their page. */
   currentCandidates: Set<string>;
   country: string;
 }
-const { election, winner, currentCandidates, country } = Astro.props;
+const { election, winner, numbers, currentCandidates, country } = Astro.props;
 
 const OUTCOME = { kept: 'Kept', partly_kept: 'Partly kept', broken: 'Broken', blocked: 'Blocked', unclear: 'Unclear' } as const;
-const firstRound = election.rounds.find((r) => r.round === 1);
 const rounds = [...election.rounds].sort((a, b) => a.round - b.round);
 // Every result line is stored (so earlier runs are complete); the card shows round 1 candidates with at least 10% of valid votes.
 // The 10% display rule is for presidential first rounds; other election types show every stored line.
@@ -35,57 +39,80 @@ const year = election.date.slice(0, 4);
     <h2 id={election.slug} class="scroll-mt-4 text-lg font-semibold leading-snug">{election.name} <span class="font-normal text-muted">· {year}</span></h2>
     {election.sample && <Badge>Sample</Badge>}
   </div>
-  <p class="mt-1">
-    {kind.winnerLabel}: {election.winner?.name}{election.winner?.family && ` (${election.winner.family})`}.
-    {firstRound?.turnout !== undefined && ` Turnout${election.rounds.length > 1 ? ' in round 1' : ''}: ${firstRound.turnout}%.`}
-  </p>
+  <p class="mt-1">{kind.winnerLabel}: {election.winner?.name}{election.winner?.family && ` (${election.winner.family})`}.</p>
 
-  <Expandable label="Results, promises and sources">
+  <Expandable label={winner ? 'Promises, record and results' : 'What happened and results'}>
     <div class="space-y-6">
       {
-        rounds.map((r) => (
+        winner && (
           <div>
-            <table class="w-full text-left text-sm">
-              <caption class="mb-1 text-left font-medium">
-                {election.rounds.length === 1 ? 'Results' : `Round ${r.round}`} · {formatDate(r.date)}{r.turnout !== undefined && ` · turnout ${r.turnout}%`}
-              </caption>
-              <thead class="text-muted">
-                <tr>
-                  <th scope="col" class="py-1 pr-3 font-medium">{kind.rowLabel}</th>
-                  {shown(r).some((l) => l.family) && <th scope="col" class="py-1 pr-3 font-medium">Political family</th>}
-                  {hasElectoralVotes(r) && <th scope="col" class="py-1 pr-3 text-right font-medium">Electoral votes</th>}
-                  {hasSeats(r) && <th scope="col" class="py-1 pr-3 text-right font-medium">Seats</th>}
-                  {hasShare(r) && <th scope="col" class="py-1 text-right font-medium">Share</th>}
-                </tr>
-              </thead>
-              <tbody>
-                {shown(r).map((line) => (
-                  <tr class="border-t border-line">
-                    <th scope="row" class="py-1.5 pr-3 font-normal">
-                      {line.person && currentCandidates.has(line.person) ? (
-                        <a href={`/${country}/candidates/${line.person}/`} class="text-accent underline underline-offset-2">{line.name}</a>
-                      ) : (
-                        line.name
-                      )}
-                    </th>
-                    {shown(r).some((l) => l.family) && <td class="py-1.5 pr-3">{line.family}</td>}
-                    {hasElectoralVotes(r) && <td class="py-1.5 pr-3 text-right tabular-nums">{line.electoral_votes}</td>}
-                    {hasSeats(r) && <td class="py-1.5 pr-3 text-right tabular-nums">{line.seats}{r.seats_total ? ` of ${r.seats_total}` : ''}</td>}
-                    {hasShare(r) && <td class="py-1.5 text-right tabular-nums">{line.share === undefined ? '' : `${line.share}%`}</td>}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            {r.round === 1 && election.kind === 'presidential' && r.results.length > shown(r).length && <p class="mt-1 text-sm text-muted">Candidates with at least 10% of valid votes. {r.results.length} candidates stood.</p>}
-            <div class="mt-1"><SourceLink source_url={r.source_url} source_date={r.source_date} last_checked={r.last_checked} source_date_is_retrieval={r.source_date_is_retrieval} /></div>
-            {r.also_sources.map((s) => (
-              <div class="mt-1">
-                {s.label && <p class="text-sm text-muted">{s.label}</p>}
-                <SourceLink source_url={s.source_url} source_date={s.source_date} last_checked={s.last_checked} source_date_is_retrieval={s.source_date_is_retrieval} />
-              </div>
-            ))}
+            <h3 class="font-semibold">What the winner promised</h3>
+            {winner.promises.every((p) => p.status === 'not_found') ? (
+              <p class="mt-2 text-muted">
+                No headline promises found as of <time datetime={winner.promises[0]?.status === 'not_found' ? winner.promises[0].checked_on : undefined}>{winner.promises[0]?.status === 'not_found' ? formatDate(winner.promises[0].checked_on) : ''}</time>.
+              </p>
+            ) : (
+              <ol class="mt-2 space-y-4">
+              {winner.promises.map((p) =>
+                p.status !== 'not_found' ? (
+                  <li>
+                    <p>{p.text}</p>
+                    {p.status === 'found' && p.what_happened && <p class="mt-1"><span class="font-medium">What happened:</span> {p.what_happened}</p>}
+                    <p class="mt-1 flex flex-wrap items-center gap-2 text-sm">
+                      <Badge>{p.status === 'found' ? OUTCOME[p.outcome] : 'Not rated'}</Badge>
+                      <span class="text-muted">{p.status === 'found' ? `Rated by ${p.rated_by}` : `From: ${p.document}`}</span>
+                    </p>
+                    <SourceLink source_url={p.source_url} source_date={p.source_date} last_checked={p.last_checked} source_date_is_retrieval={p.source_date_is_retrieval} />
+                  </li>
+                ) : (
+                  <li class="text-muted">
+                    No promise found as of <time datetime={p.checked_on}>{formatDate(p.checked_on)}</time>.
+                  </li>
+                ),
+              )}
+              </ol>
+            )}
           </div>
-        ))
+        )
+      }
+
+      {
+        numbers && (
+          <div>
+            <h3 class="font-semibold">
+              Numbers for the term{numbers.shown && ` (${numbers.years.first} to ${numbers.years.last}${numbers.ongoing ? ', so far' : ''})`}
+            </h3>
+            {numbers.shown ? (
+              <>
+                <p class="mt-1 text-sm text-muted">These show what happened, not what the winner caused: crises, wars and other decision-makers move them too.</p>
+                <dl class="mt-2 space-y-3">
+                  {numbers.rows.map((row) => (
+                    <div>
+                      <dt class="font-medium">{row.label}</dt>
+                      <dd>
+                        <p class={row.missing ? 'text-muted' : 'tabular-nums'}>
+                          {row.text}
+                          {row.checked_on && <> as of <time datetime={row.checked_on}>{formatDate(row.checked_on)}</time>.</>}
+                        </p>
+                        {row.measure && <p class="text-sm text-muted">{row.measure}</p>}
+                        {row.source && <SourceLink {...row.source} />}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+                <div class="mt-3">
+                  <p class="text-sm text-muted">{numbers.takes_office.text} A year counts for whoever held office for most of it.</p>
+                  <SourceLink source_url={numbers.takes_office.source_url} source_date={numbers.takes_office.source_date} last_checked={numbers.takes_office.last_checked} source_date_is_retrieval={numbers.takes_office.source_date_is_retrieval} />
+                </div>
+              </>
+            ) : (
+              <>
+                <p class="mt-2">{numbers.reason}</p>
+                <SourceLink source_url={numbers.source_url} source_date={numbers.source_date} last_checked={numbers.last_checked} source_date_is_retrieval={numbers.source_date_is_retrieval} />
+              </>
+            )}
+          </div>
+        )
       }
 
       {
@@ -171,35 +198,49 @@ const year = election.date.slice(0, 4);
       }
 
       {
-        winner && (
+        rounds.map((r) => (
           <div>
-            <h3 class="font-semibold">Headline promises of the winner</h3>
-            {winner.promises.every((p) => p.status === 'not_found') ? (
-              <p class="mt-2 text-muted">
-                No headline promises found as of <time datetime={winner.promises[0]?.status === 'not_found' ? winner.promises[0].checked_on : undefined}>{winner.promises[0]?.status === 'not_found' ? formatDate(winner.promises[0].checked_on) : ''}</time>.
-              </p>
-            ) : (
-              <ol class="mt-2 space-y-4">
-              {winner.promises.map((p) =>
-                p.status === 'found' ? (
-                  <li>
-                    <p>{p.text}</p>
-                    <p class="mt-1 flex flex-wrap items-center gap-2 text-sm">
-                      <Badge>{OUTCOME[p.outcome]}</Badge>
-                      <span class="text-muted">Rated by {p.rated_by}</span>
-                    </p>
-                    <SourceLink source_url={p.source_url} source_date={p.source_date} last_checked={p.last_checked} source_date_is_retrieval={p.source_date_is_retrieval} />
-                  </li>
-                ) : (
-                  <li class="text-muted">
-                    No promise found as of <time datetime={p.checked_on}>{formatDate(p.checked_on)}</time>.
-                  </li>
-                ),
-              )}
-              </ol>
-            )}
+            <table class="w-full text-left text-sm">
+              <caption class="mb-1 text-left font-medium">
+                {election.rounds.length === 1 ? 'Results' : `Round ${r.round}`} · {formatDate(r.date)}{r.turnout !== undefined && ` · turnout ${r.turnout}%`}
+              </caption>
+              <thead class="text-muted">
+                <tr>
+                  <th scope="col" class="py-1 pr-3 font-medium">{kind.rowLabel}</th>
+                  {shown(r).some((l) => l.family) && <th scope="col" class="py-1 pr-3 font-medium">Political family</th>}
+                  {hasElectoralVotes(r) && <th scope="col" class="py-1 pr-3 text-right font-medium">Electoral votes</th>}
+                  {hasSeats(r) && <th scope="col" class="py-1 pr-3 text-right font-medium">Seats</th>}
+                  {hasShare(r) && <th scope="col" class="py-1 text-right font-medium">Share</th>}
+                </tr>
+              </thead>
+              <tbody>
+                {shown(r).map((line) => (
+                  <tr class="border-t border-line">
+                    <th scope="row" class="py-1.5 pr-3 font-normal">
+                      {line.person && currentCandidates.has(line.person) ? (
+                        <a href={`/${country}/candidates/${line.person}/`} class="text-accent underline underline-offset-2">{line.name}</a>
+                      ) : (
+                        line.name
+                      )}
+                    </th>
+                    {shown(r).some((l) => l.family) && <td class="py-1.5 pr-3">{line.family}</td>}
+                    {hasElectoralVotes(r) && <td class="py-1.5 pr-3 text-right tabular-nums">{line.electoral_votes}</td>}
+                    {hasSeats(r) && <td class="py-1.5 pr-3 text-right tabular-nums">{line.seats}{r.seats_total ? ` of ${r.seats_total}` : ''}</td>}
+                    {hasShare(r) && <td class="py-1.5 text-right tabular-nums">{line.share === undefined ? '' : `${line.share}%`}</td>}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            {r.round === 1 && election.kind === 'presidential' && r.results.length > shown(r).length && <p class="mt-1 text-sm text-muted">Candidates with at least 10% of valid votes. {r.results.length} candidates stood.</p>}
+            <div class="mt-1"><SourceLink source_url={r.source_url} source_date={r.source_date} last_checked={r.last_checked} source_date_is_retrieval={r.source_date_is_retrieval} /></div>
+            {r.also_sources.map((s) => (
+              <div class="mt-1">
+                {s.label && <p class="text-sm text-muted">{s.label}</p>}
+                <SourceLink source_url={s.source_url} source_date={s.source_date} last_checked={s.last_checked} source_date_is_retrieval={s.source_date_is_retrieval} />
+              </div>
+            ))}
           </div>
-        )
+        ))
       }
     </div>
   </Expandable>
