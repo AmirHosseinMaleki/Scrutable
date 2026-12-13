@@ -1,6 +1,6 @@
 /** Content access for pages. Everything is read at build time from src/content. */
 import { getCollection } from 'astro:content';
-import type { Candidacy, Country, Election, Person, Topic } from '../content/schemas';
+import type { Candidacy, Country, Election, Indicators, Person, Topic } from '../content/schemas';
 import { compareBySortName } from './display';
 import { oldestChecked } from './sources';
 
@@ -62,10 +62,15 @@ export async function getWinnerCandidacy(electionSlug: string, person: string): 
   return (await getCollection('candidacies')).find((c) => c.id === `${electionSlug}/${person}`)?.data;
 }
 
+/** The country's numbers file, when it has one. */
+export async function getIndicators(country: string): Promise<Indicators | undefined> {
+  return (await getCollection('indicators')).find((i) => i.id === country)?.data;
+}
+
 /** The oldest last_checked date across all content: shown on pages that carry no facts of their own. */
 export async function siteLastChecked(): Promise<string | undefined> {
   const all = await Promise.all(
-    (['countries', 'elections', 'candidacies'] as const).map(async (name) => (await getCollection(name)).map((e) => e.data)),
+    (['countries', 'elections', 'candidacies', 'indicators'] as const).map(async (name) => (await getCollection(name)).map((e) => e.data)),
   );
   return oldestChecked(...all.flat());
 }

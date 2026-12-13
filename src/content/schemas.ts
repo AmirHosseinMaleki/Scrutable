@@ -256,10 +256,20 @@ const promiseFound = z.strictObject({
   outcome: promiseOutcome,
   /** Named tracker or fact-checker that rated the outcome. We never rate without one. */
   rated_by: z.string().min(1),
+  /** What became of the promise, taken from the same page as the verdict. */
+  what_happened: cardText.optional(),
+  ...sourceFields,
+});
+/** A pledge from the winner's own programme, for a term no tracker rated. It carries no verdict and no account of what happened. */
+const promisePledge = z.strictObject({
+  status: z.literal('pledge'),
+  text: cardText,
+  /** Name of the programme or summary the pledge is taken from, as the page titles it. */
+  document: z.string().min(1),
   ...sourceFields,
 });
 const promiseGap = z.strictObject({ status: z.literal('not_found'), checked_on: isoDate });
-export const promiseSchema = z.discriminatedUnion('status', [promiseFound, promiseGap]);
+export const promiseSchema = z.discriminatedUnion('status', [promiseFound, promisePledge, promiseGap]);
 
 export const candidacySchema = z.strictObject({
   election: slug,
@@ -293,6 +303,44 @@ export const candidacySchema = z.strictObject({
   promises: z.array(promiseSchema).default([]),
 });
 
+// --- Indicators (numbers shown on past election cards) ---------------------
+
+/** The same four numbers for every term in every country, in this order. */
+export const INDICATOR_IDS = ['unemployment', 'inflation', 'public_debt', 'growth'] as const;
+
+const indicatorSeries = z.discriminatedUnion('status', [
+  z.strictObject({
+    id: z.enum(INDICATOR_IDS),
+    status: z.literal('found'),
+    /** What exactly is measured, e.g. which age group or price index. */
+    measure: cardText,
+    /** One figure per finished calendar year, in percent. */
+    values: z.record(z.string().regex(/^\d{4}$/, 'Use a quoted four-digit year'), z.number()),
+    ...sourceFields,
+  }),
+  z.strictObject({ id: z.enum(INDICATOR_IDS), status: z.literal('not_found'), checked_on: isoDate }),
+]);
+
+/**
+ * One file per country (indicators/<country>.yaml). One source per series keeps the numbers checkable, and every card
+ * takes its figures from the same series by the same rule, so nothing is picked by hand.
+ */
+export const indicatorsSchema = z.discriminatedUnion('shown', [
+  z.strictObject({
+    shown: z.literal(true),
+    sample: z.boolean().default(false),
+    /** When the winner takes office, which decides whether the election year counts as theirs. */
+    takes_office: z.strictObject({
+      year: z.enum(['election_year', 'following_year']),
+      text: cardText,
+      ...sourceFields,
+    }),
+    series: z.array(indicatorSeries),
+  }),
+  /** A country where the numbers would mislead: the card says why instead. */
+  z.strictObject({ shown: z.literal(false), sample: z.boolean().default(false), reason: cardText, ...sourceFields }),
+]);
+
 // --- Collections table, shared by Astro and scripts/validate-content.ts ---------------
 
 export const collections = {
@@ -301,6 +349,7 @@ export const collections = {
   people: { dir: 'people', schema: personSchema },
   candidacies: { dir: 'candidacies', schema: candidacySchema },
   topics: { dir: 'topics', schema: topicSchema },
+  indicators: { dir: 'indicators', schema: indicatorsSchema },
 } as const;
 
 export type CollectionName = keyof typeof collections;
@@ -308,6 +357,8 @@ export type Country = z.infer<typeof countrySchema>;
 export type Election = z.infer<typeof electionSchema>;
 export type Person = z.infer<typeof personSchema>;
 export type Topic = z.infer<typeof topicSchema>;
+export type Indicators = z.infer<typeof indicatorsSchema>;
+export type IndicatorId = (typeof INDICATOR_IDS)[number];
 export type Candidacy = z.infer<typeof candidacySchema>;
 export type AlsoDeclared = z.infer<typeof alsoDeclared>;
 export type Position = z.infer<typeof positionSchema>;

@@ -1,5 +1,5 @@
 /** Reads every YAML file under src/content, shared by validate-content and verify-quotes. */
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
@@ -9,6 +9,8 @@ import type { Entry, Issue, Loaded } from '../src/lib/validation';
 export const contentDir = fileURLToPath(new URL('../src/content', import.meta.url));
 
 function yamlFiles(dir: string): string[] {
+  // A collection with no content yet has no folder.
+  if (!existsSync(dir)) return [];
   return readdirSync(dir, { withFileTypes: true, recursive: true })
     .filter((f) => f.isFile() && f.name.endsWith('.yaml'))
     .map((f) => join(f.parentPath, f.name))

@@ -13,4 +13,5 @@ export const collections = {
   people: defineCollection({ loader: yaml(defs.people.dir), schema: defs.people.schema }),
   candidacies: defineCollection({ loader: yaml(defs.candidacies.dir), schema: defs.candidacies.schema }),
   topics: defineCollection({ loader: yaml(defs.topics.dir), schema: defs.topics.schema }),
+  indicators: defineCollection({ loader: yaml(defs.indicators.dir), schema: defs.indicators.schema }),
 };

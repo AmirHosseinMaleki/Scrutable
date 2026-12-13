@@ -77,6 +77,43 @@ describe('validateContent', () => {
     expect(errors((c) => delete (c.candidacies[2]!.data as any).promises[2].rated_by).length).toBeGreaterThan(0);
   });
 
+  const pledge = { status: 'pledge', text: 'A pledge.', document: 'Programme', source_url: 'https://example.com/p', source_date: '2026-10-01', last_checked: '2026-11-01' };
+  const promises = (c: ReturnType<typeof validContent>) => (c.candidacies[2]!.data as any).promises;
+
+  it('accepts unrated pledges, which carry no verdict', () => {
+    expect(errors((c) => ((c.candidacies[2]!.data as any).promises = [pledge, pledge, { status: 'not_found', checked_on: '2026-11-01' }]))).toEqual([]);
+    expect(errors((c) => (promises(c)[0] = { ...pledge, outcome: 'kept' })).length).toBeGreaterThan(0);
+    expect(errors((c) => (promises(c)[0] = { ...pledge, what_happened: 'It happened.' })).length).toBeGreaterThan(0);
+  });
+
+  it('fails when rated promises and pledges are mixed', () => {
+    expect(errors((c) => (promises(c)[0] = pledge)).some((i) => i.message.includes('do not mix'))).toBe(true);
+  });
+
+  it('fails on a verdict for a running term', () => {
+    expect(errors((c) => ((c.elections[1]!.data as any).term.ongoing = true)).some((i) => i.message.includes('running term'))).toBe(true);
+  });
+
+  const series = ['unemployment', 'inflation', 'public_debt', 'growth'].map((id) => ({ id, status: 'not_found', checked_on: '2026-11-01' }));
+  const indicators = (data: object, id = 'fr') => (c: ReturnType<typeof validContent>) => c.indicators.push({ file: `indicators/${id}.yaml`, id, data });
+  const shown = (s: object[]) => ({
+    shown: true,
+    sample: true,
+    takes_office: { year: 'election_year', text: 'Takes office in May.', source_url: 'https://example.com/t', source_date: '2026-10-01', last_checked: '2026-11-01' },
+    series: s,
+  });
+
+  it('accepts a country file with the four series', () => {
+    expect(errors(indicators(shown(series)))).toEqual([]);
+  });
+
+  it('needs all four series, a real country and finished years', () => {
+    expect(errors(indicators(shown(series.slice(1)))).some((i) => i.message.includes('exactly one'))).toBe(true);
+    expect(errors(indicators(shown(series), 'xx')).some((i) => i.message.includes('named after a country'))).toBe(true);
+    const running = { id: 'growth', status: 'found', measure: 'M.', values: { '2026': 1 }, source_url: 'https://example.com/g', source_date: '2026-10-01', last_checked: '2026-11-01' };
+    expect(errors(indicators(shown([...series.slice(0, 3), running]))).some((i) => i.message.includes('not a finished year'))).toBe(true);
+  });
+
   it('fails on promises for upcoming candidates', () => {
     expect(errors((c) => ((c.candidacies[0]!.data as any).promises = [{ status: 'not_found', checked_on: '2026-11-01' }])).length).toBeGreaterThan(0);
   });

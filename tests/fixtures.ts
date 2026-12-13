@@ -11,6 +11,7 @@ export function validContent(): Loaded {
   const profile = { party: 'P', family: 'F', one_line: 'A line.', background: 'Background.', ...src };
   const card = { title: 'T', summary: 'S.', ...src };
   return {
+    indicators: [],
     countries: [{ file: 'countries/fr.yaml', id: 'fr', data: { name: 'France', sample: true, intro: 'Intro.', how_it_works: [card], how_to_vote: [card] } }],
     topics: [
       { file: 'topics/fr/t1.yaml', id: 'fr/t1', data: topic(1) },
