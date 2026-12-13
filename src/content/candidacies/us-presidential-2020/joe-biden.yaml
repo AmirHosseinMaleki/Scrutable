@@ -3,25 +3,29 @@ election: us-presidential-2020
 person: joe-biden
 sample: false
 status: official
+# Each link is the latest PolitiFact update for the promise: it carries both the verdict and what happened.
 promises:
   - status: found
-    text: 'Get COVID-19 under control.'
+    text: "Get COVID-19 under control."
     outcome: kept
     rated_by: PolitiFact
-    source_url: https://www.politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/386909/get-covid-19-under-control/
+    what_happened: "PolitiFact reported that experts considered it fair to call the pandemic under control. Rated in September 2022, partway through the term."
+    source_url: https://www.politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/386909/get-covid-19-under-control/article/386914/
     source_date: "2022-09-22"
     last_checked: "2026-12-13"
   - status: found
-    text: 'Bring Republicans and Democrats together to deliver economic relief.'
+    text: "Bring Republicans and Democrats together to deliver economic relief."
     outcome: partly_kept
     rated_by: PolitiFact
-    source_url: https://www.politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/386915/get-bipartisan-cooperation-economy/
+    what_happened: "Most of his main economic plans had no Republican support, but the infrastructure law passed with some. Rated in December 2021, partway through the term."
+    source_url: https://www.politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/386915/get-bipartisan-cooperation-economy/article/386917/
     source_date: "2021-12-22"
     last_checked: "2026-12-13"
   - status: found
-    text: 'Set up a national commission on policing, run out of the White House.'
+    text: "Set up a national commission on policing, run out of the White House."
     outcome: partly_kept
     rated_by: PolitiFact
-    source_url: https://www.politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/386918/use-national-commission-address-policing-issues/
+    what_happened: "He did not create the commission, but he signed an order that took steps to reform federal law enforcement."
+    source_url: https://www.politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/386918/use-national-commission-address-policing-issues/article/386922/
     source_date: "2024-12-09"
     last_checked: "2026-12-13"
