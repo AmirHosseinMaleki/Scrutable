@@ -2,10 +2,27 @@ election: "cz-presidential-2023"
 person: "petr-pavel"
 sample: false
 status: "official"
+# Rule: the term is running, so nothing is rated. The page groups pledges by area: the first stated pledge in each of
+# the first three areas (foreign policy, economy, energy). The page prints no publication date.
 promises:
-  - status: "not_found"
-    checked_on: "2026-12-13"
-  - status: "not_found"
-    checked_on: "2026-12-13"
-  - status: "not_found"
-    checked_on: "2026-12-13"
+  - status: "pledge"
+    text: "Use contacts and influence abroad as fully as possible for the country's benefit."
+    document: "His vision for the presidency on his campaign website, list of priorities"
+    source_url: "https://www.generalpavel.cz/ma-vize"
+    source_date: "2026-12-13"
+    last_checked: "2026-12-13"
+    source_date_is_retrieval: true
+  - status: "pledge"
+    text: "Speak to the public regularly about the state of the economy."
+    document: "His vision for the presidency on his campaign website, list of priorities"
+    source_url: "https://www.generalpavel.cz/ma-vize"
+    source_date: "2026-12-13"
+    last_checked: "2026-12-13"
+    source_date_is_retrieval: true
+  - status: "pledge"
+    text: "Help end the long-ignored dependence on one dominant energy supplier, Russia."
+    document: "His vision for the presidency on his campaign website, list of priorities"
+    source_url: "https://www.generalpavel.cz/ma-vize"
+    source_date: "2026-12-13"
+    last_checked: "2026-12-13"
+    source_date_is_retrieval: true
