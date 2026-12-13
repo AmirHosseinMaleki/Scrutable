@@ -1,11 +1,35 @@
+# Rule: the first three entries of Lui Président's list of the "60 commitments", in its own order (numbers 01, 02.1
+# and 02.2). The site is offline, so these are copies in the Internet Archive taken after the term ended or later.
+# Lui Président was run by students of the ESJ Lille journalism school: https://www.luipresident.fr/a-propos (archived).
 election: fr-presidential-2012
 person: francois-hollande
 sample: false
 status: official
 promises:
-  - status: not_found
-    checked_on: "2026-12-05"
-  - status: not_found
-    checked_on: "2026-12-05"
-  - status: not_found
-    checked_on: "2026-12-05"
+  - status: found
+    text: "Create a public investment bank."
+    outcome: kept
+    rated_by: "Lui Président"
+    what_happened: "A law set up the bank at the start of 2013, and its first board met in February 2013."
+    source_url: https://web.archive.org/web/20170630090409/http://www.luipresident.fr/francois-hollande/engagement/banque-publique-dinvestissement-3
+    source_date: "2026-12-13"
+    last_checked: "2026-12-13"
+    source_date_is_retrieval: true
+  - status: found
+    text: "Create a savings account for industry, with all its money going to small and innovative businesses."
+    outcome: partly_kept
+    rated_by: "Lui Président"
+    what_happened: "No new account was created. The ceiling of an existing one was doubled, but its money does not all go to businesses."
+    source_url: https://web.archive.org/web/20190918053124/https://www.luipresident.fr/francois-hollande/engagement/livret-depargne-industrie-dedie-aux-pme-237
+    source_date: "2026-12-13"
+    last_checked: "2026-12-13"
+    source_date_is_retrieval: true
+  - status: found
+    text: "Raise the limit of the sustainable development savings account to 12,000 euros."
+    outcome: kept
+    rated_by: "Lui Président"
+    what_happened: "A decree of September 2012 doubled the limit to 12,000 euros."
+    source_url: https://web.archive.org/web/20190918051757/https://www.luipresident.fr/francois-hollande/engagement/augmentation-du-livret-developpement-durable-5
+    source_date: "2026-12-13"
+    last_checked: "2026-12-13"
+    source_date_is_retrieval: true
