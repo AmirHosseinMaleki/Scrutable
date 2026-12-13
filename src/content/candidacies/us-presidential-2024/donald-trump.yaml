@@ -1,11 +1,13 @@
+# Empty while the term is running. PolitiFact tracks the 2024 campaign on its MAGA-Meter
+# (https://www.politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/); fill after the term ends.
 election: us-presidential-2024
 person: donald-trump
 sample: false
 status: official
 promises:
   - status: not_found
-    checked_on: "2026-11-22"
+    checked_on: "2026-12-13"
   - status: not_found
-    checked_on: "2026-11-22"
+    checked_on: "2026-12-13"
   - status: not_found
-    checked_on: "2026-11-22"
+    checked_on: "2026-12-13"

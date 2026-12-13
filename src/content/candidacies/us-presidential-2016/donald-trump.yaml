@@ -1,11 +1,27 @@
+# Rule: the first three of PolitiFact's "Top Five Promises" for this campaign, in PolitiFact's order; finished terms only.
 election: us-presidential-2016
 person: donald-trump
 sample: false
 status: official
 promises:
-  - status: not_found
-    checked_on: "2026-11-22"
-  - status: not_found
-    checked_on: "2026-11-22"
-  - status: not_found
-    checked_on: "2026-11-22"
+  - status: found
+    text: 'Repeal the Affordable Care Act, known as Obamacare, and replace it.'
+    outcome: broken
+    rated_by: PolitiFact
+    source_url: https://www.politifact.com/truth-o-meter/promises/trumpometer/promise/386376/repeal-obamacare/
+    source_date: "2020-07-15"
+    last_checked: "2026-12-13"
+  - status: found
+    text: 'Build a wall on the southern border and have Mexico pay for it.'
+    outcome: broken
+    rated_by: PolitiFact
+    source_url: https://www.politifact.com/truth-o-meter/promises/trumpometer/promise/386428/build-wall-and-make-mexico-pay-it/
+    source_date: "2020-07-15"
+    last_checked: "2026-12-13"
+  - status: found
+    text: 'Suspend immigration from places prone to terrorism, such as Syria and Libya.'
+    outcome: kept
+    rated_by: PolitiFact
+    source_url: https://www.politifact.com/truth-o-meter/promises/trumpometer/promise/386470/suspend-immigration-terror-prone-places/
+    source_date: "2018-06-26"
+    last_checked: "2026-12-13"

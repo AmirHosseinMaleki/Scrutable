@@ -1,11 +1,28 @@
+# Rule: the first three of PolitiFact's "Top Five Promises" for this campaign, in PolitiFact's order; finished terms only.
+# PolitiFact rated these over both of Obama's terms; source_date is the latest update printed on each rating page.
 election: us-presidential-2008
 person: barack-obama
 sample: false
 status: official
 promises:
-  - status: not_found
-    checked_on: "2026-11-22"
-  - status: not_found
-    checked_on: "2026-11-22"
-  - status: not_found
-    checked_on: "2026-11-22"
+  - status: found
+    text: 'Close the detention center at Guantanamo Bay. PolitiFact''s rating covers both of Obama''s terms.'
+    outcome: broken
+    rated_by: PolitiFact
+    source_url: https://www.politifact.com/truth-o-meter/promises/obameter/promise/382093/close-the-guantanamo-bay-detention-center/
+    source_date: "2017-01-20"
+    last_checked: "2026-12-13"
+  - status: found
+    text: 'Limit wiretaps without a warrant by giving Congress more oversight of surveillance. PolitiFact''s rating covers both of Obama''s terms.'
+    outcome: partly_kept
+    rated_by: PolitiFact
+    source_url: https://www.politifact.com/truth-o-meter/promises/obameter/promise/382123/end-warrantless-wiretaps/
+    source_date: "2016-11-18"
+    last_checked: "2026-12-13"
+  - status: found
+    text: 'Add personnel, infrastructure and technology at the border and ports of entry. PolitiFact last updated this rating in August 2012, during Obama''s first term.'
+    outcome: partly_kept
+    rated_by: PolitiFact
+    source_url: https://www.politifact.com/truth-o-meter/promises/obameter/promise/382533/secure-the-borders/
+    source_date: "2012-08-31"
+    last_checked: "2026-12-13"

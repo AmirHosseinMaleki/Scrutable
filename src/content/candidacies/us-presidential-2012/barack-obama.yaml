@@ -1,11 +1,13 @@
+# Empty: PolitiFact has no separate "Top Five Promises" list for the 2012 campaign. It added the new 2012 pledges to the
+# Obameter, which covers the 2008 campaign too (https://politifact.com/article/2013/jan/20/rating-obamas-2nd-term-promises/).
 election: us-presidential-2012
 person: barack-obama
 sample: false
 status: official
 promises:
   - status: not_found
-    checked_on: "2026-11-22"
+    checked_on: "2026-12-13"
   - status: not_found
-    checked_on: "2026-11-22"
+    checked_on: "2026-12-13"
   - status: not_found
-    checked_on: "2026-11-22"
+    checked_on: "2026-12-13"
