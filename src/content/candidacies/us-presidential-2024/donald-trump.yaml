@@ -1,13 +1,25 @@
-# Empty while the term is running. PolitiFact tracks the 2024 campaign on its MAGA-Meter
-# (https://www.politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/); fill after the term ends.
+# Not rated while the term is running. These are the first three of the twenty promises that open the platform,
+# in its order. PolitiFact tracks the campaign on its MAGA-Meter: rate these from it after the term ends.
 election: us-presidential-2024
 person: donald-trump
 sample: false
 status: official
 promises:
-  - status: not_found
-    checked_on: "2026-12-13"
-  - status: not_found
-    checked_on: "2026-12-13"
-  - status: not_found
-    checked_on: "2026-12-13"
+  - status: pledge
+    text: "Seal the border and stop migrants crossing illegally."
+    document: "2024 Republican Party Platform, opening list of twenty promises"
+    source_url: https://www.presidency.ucsb.edu/documents/2024-republican-party-platform
+    source_date: "2024-07-08"
+    last_checked: "2026-12-13"
+  - status: pledge
+    text: "Carry out the largest deportation operation in the country's history."
+    document: "2024 Republican Party Platform, opening list of twenty promises"
+    source_url: https://www.presidency.ucsb.edu/documents/2024-republican-party-platform
+    source_date: "2024-07-08"
+    last_checked: "2026-12-13"
+  - status: pledge
+    text: "End inflation and make living costs affordable."
+    document: "2024 Republican Party Platform, opening list of twenty promises"
+    source_url: https://www.presidency.ucsb.edu/documents/2024-republican-party-platform
+    source_date: "2024-07-08"
+    last_checked: "2026-12-13"

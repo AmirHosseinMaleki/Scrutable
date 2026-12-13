@@ -4,25 +4,29 @@ election: us-presidential-2008
 person: barack-obama
 sample: false
 status: official
+# Each link is the latest PolitiFact update for the promise: it carries both the verdict and what happened.
 promises:
   - status: found
-    text: 'Close the detention center at Guantanamo Bay. PolitiFact''s rating covers both of Obama''s terms.'
+    text: "Close the detention center at Guantanamo Bay."
     outcome: broken
     rated_by: PolitiFact
-    source_url: https://www.politifact.com/truth-o-meter/promises/obameter/promise/382093/close-the-guantanamo-bay-detention-center/
+    what_happened: "Obama cut the number of prisoners from 242 to 41, but the prison was still open when he left office. PolitiFact's rating covers both of his terms."
+    source_url: https://www.politifact.com/truth-o-meter/promises/obameter/promise/382093/close-the-guantanamo-bay-detention-center/article/382110/
     source_date: "2017-01-20"
     last_checked: "2026-12-13"
   - status: found
-    text: 'Limit wiretaps without a warrant by giving Congress more oversight of surveillance. PolitiFact''s rating covers both of Obama''s terms.'
+    text: "Limit wiretaps without a warrant by giving Congress more oversight of surveillance."
     outcome: partly_kept
     rated_by: PolitiFact
-    source_url: https://www.politifact.com/truth-o-meter/promises/obameter/promise/382123/end-warrantless-wiretaps/
+    what_happened: "A 2015 law ended the bulk collection of phone records, while critics said loopholes remained. PolitiFact's rating covers both of Obama's terms."
+    source_url: https://www.politifact.com/truth-o-meter/promises/obameter/promise/382123/end-warrantless-wiretaps/article/382129/
     source_date: "2016-11-18"
     last_checked: "2026-12-13"
   - status: found
-    text: 'Add personnel, infrastructure and technology at the border and ports of entry. PolitiFact last updated this rating in August 2012, during Obama''s first term.'
+    text: "Add personnel, infrastructure and technology at the border and ports of entry."
     outcome: partly_kept
     rated_by: PolitiFact
-    source_url: https://www.politifact.com/truth-o-meter/promises/obameter/promise/382533/secure-the-borders/
+    what_happened: "Staff and resources at the border grew, but reports said a sizeable part of it was not under control. Rated in August 2012, during Obama's first term."
+    source_url: https://www.politifact.com/truth-o-meter/promises/obameter/promise/382533/secure-the-borders/article/382538/
     source_date: "2012-08-31"
     last_checked: "2026-12-13"

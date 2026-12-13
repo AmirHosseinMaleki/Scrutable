@@ -1,0 +1,111 @@
+# Figures read on 13 December 2026 from the World Bank's data service,
+# https://api.worldbank.org/v2/country/USA/indicator/<code>?format=json&date=2008:2025 (last updated 11 November 2026),
+# rounded to two decimals. source_url is the reader page for the same series: it refuses automated requests, so it was not read.
+shown: true
+sample: false
+takes_office:
+  year: following_year
+  text: "The president takes office at noon on 20 January after the election."
+  source_url: https://www.archives.gov/founding-docs/amendments-11-27
+  source_date: "2026-12-13"
+  last_checked: "2026-12-13"
+  source_date_is_retrieval: true
+series:
+  - id: unemployment
+    status: found
+    measure: "Share of the labour force without work: the International Labour Organization estimate published by the World Bank."
+    values:
+      "2008": 5.78
+      "2009": 9.25
+      "2010": 9.63
+      "2011": 8.95
+      "2012": 8.07
+      "2013": 7.38
+      "2014": 6.17
+      "2015": 5.28
+      "2016": 4.87
+      "2017": 4.36
+      "2018": 3.9
+      "2019": 3.67
+      "2020": 8.05
+      "2021": 5.35
+      "2022": 3.65
+      "2023": 3.64
+      "2024": 4.02
+      "2025": 4.2
+    source_url: https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=US
+    source_date: "2026-11-11"
+    last_checked: "2026-12-13"
+  - id: inflation
+    status: found
+    measure: "Yearly change in consumer prices, published by the World Bank."
+    values:
+      "2008": 3.84
+      "2009": -0.36
+      "2010": 1.64
+      "2011": 3.16
+      "2012": 2.07
+      "2013": 1.46
+      "2014": 1.62
+      "2015": 0.12
+      "2016": 1.26
+      "2017": 2.13
+      "2018": 2.44
+      "2019": 1.81
+      "2020": 1.23
+      "2021": 4.7
+      "2022": 8.0
+      "2023": 4.12
+      "2024": 2.95
+    source_url: https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=US
+    source_date: "2026-11-11"
+    last_checked: "2026-12-13"
+  - id: public_debt
+    status: found
+    measure: "Central government debt, published by the World Bank. State and local government debt is not included."
+    values:
+      "2008": 63.97
+      "2009": 76.03
+      "2010": 85.15
+      "2011": 89.73
+      "2012": 93.83
+      "2013": 95.51
+      "2014": 95.64
+      "2015": 96.14
+      "2016": 98.12
+      "2017": 97.21
+      "2018": 98.63
+      "2019": 100.23
+      "2020": 124.51
+      "2021": 118.28
+      "2022": 112.72
+      "2023": 114.74
+      "2024": 115.79
+    source_url: https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=US
+    source_date: "2026-11-11"
+    last_checked: "2026-12-13"
+  - id: growth
+    status: found
+    measure: "Yearly change in GDP after removing price changes, published by the World Bank."
+    values:
+      "2008": 0.11
+      "2009": -2.58
+      "2010": 2.7
+      "2011": 1.56
+      "2012": 2.29
+      "2013": 2.12
+      "2014": 2.52
+      "2015": 2.95
+      "2016": 1.82
+      "2017": 2.46
+      "2018": 2.97
+      "2019": 2.58
+      "2020": -2.08
+      "2021": 6.15
+      "2022": 2.52
+      "2023": 2.93
+      "2024": 2.79
+      "2025": 2.16
+    source_url: https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=US
+    source_date: "2026-11-11"
+    last_checked: "2026-12-13"

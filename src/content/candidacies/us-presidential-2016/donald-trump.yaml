@@ -3,25 +3,29 @@ election: us-presidential-2016
 person: donald-trump
 sample: false
 status: official
+# Each link is the latest PolitiFact update for the promise: it carries both the verdict and what happened.
 promises:
   - status: found
-    text: 'Repeal the Affordable Care Act, known as Obamacare, and replace it.'
+    text: "Repeal the Affordable Care Act, known as Obamacare, and replace it."
     outcome: broken
     rated_by: PolitiFact
-    source_url: https://www.politifact.com/truth-o-meter/promises/trumpometer/promise/386376/repeal-obamacare/
+    what_happened: "Repeal stalled in the Senate in 2017, and a tax law that year set the penalty for going without insurance to zero without repealing the act. Rated in July 2020, six months before the term ended."
+    source_url: https://www.politifact.com/truth-o-meter/promises/trumpometer/promise/386376/repeal-obamacare/article/386391/
     source_date: "2020-07-15"
     last_checked: "2026-12-13"
   - status: found
-    text: 'Build a wall on the southern border and have Mexico pay for it.'
+    text: "Build a wall on the southern border and have Mexico pay for it."
     outcome: broken
     rated_by: PolitiFact
-    source_url: https://www.politifact.com/truth-o-meter/promises/trumpometer/promise/386428/build-wall-and-make-mexico-pay-it/
+    what_happened: "His administration mainly replaced existing barriers with new ones, and Mexico had paid for none of the construction. Rated in July 2020, six months before the term ended."
+    source_url: https://www.politifact.com/truth-o-meter/promises/trumpometer/promise/386428/build-wall-and-make-mexico-pay-it/article/386440/
     source_date: "2020-07-15"
     last_checked: "2026-12-13"
   - status: found
-    text: 'Suspend immigration from places prone to terrorism, such as Syria and Libya.'
+    text: "Suspend immigration from places prone to terrorism, such as Syria and Libya."
     outcome: kept
     rated_by: PolitiFact
-    source_url: https://www.politifact.com/truth-o-meter/promises/trumpometer/promise/386470/suspend-immigration-terror-prone-places/
+    what_happened: "The Supreme Court upheld the third version of the travel ban, which restricts entry from certain countries. Rated in June 2018, partway through the term."
+    source_url: https://www.politifact.com/truth-o-meter/promises/trumpometer/promise/386470/suspend-immigration-terror-prone-places/article/386486/
     source_date: "2018-06-26"
     last_checked: "2026-12-13"
